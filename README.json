@@ -6,7 +6,7 @@
         {
           "node_type": "item",
           "title": "Agent Zero",
-          "description": "General-purpose AI agent framework that learns and evolves through interaction. by @agent0ai (20,036 stars)",
+          "description": "General-purpose AI agent framework that learns and evolves through interaction. by @agent0ai (20,210 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -15,11 +15,11 @@
             "id": 812975380,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T19:24:32Z",
-            "open_issues": 189,
+            "last_commit": "2026-12-29T17:34:44Z",
+            "open_issues": 29,
             "owner": "agent0ai",
             "repo": "agent-zero",
-            "stars": 20042,
+            "stars": 20255,
             "topics": [
               "agent",
               "ai",
@@ -34,20 +34,20 @@
         {
           "node_type": "item",
           "title": "Eliza",
-          "description": "Autonomous agents for everyone. A framework for creating and deploying AI agents that evolve over time. by @elizaOS (19,945 stars)",
+          "description": "Autonomous agents for everyone. A framework for creating and deploying AI agents that evolve over time. by @elizaOS (20,005 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
             "description": "Open source agentic operating system",
             "homepage": "https://elizaresearch.ai/",
             "id": 826170402,
-            "language": "Java",
+            "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T12:05:26Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-26T02:40:03Z",
+            "open_issues": 11758,
             "owner": "elizaOS",
             "repo": "eliza",
-            "stars": 19945,
+            "stars": 20027,
             "topics": [
               "agent",
               "agentic",
@@ -71,7 +71,7 @@
         {
           "node_type": "item",
           "title": "SuperAGI",
-          "description": "A dev-first open source autonomous AI agent framework. Build, manage and run self-improving autonomous agents. by @TransformerOptimus (17,757 stars)",
+          "description": "A dev-first open source autonomous AI agent framework. Build, manage and run self-improving autonomous agents. by @TransformerOptimus (17,765 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -81,10 +81,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-01-22T22:14:07Z",
-            "open_issues": 271,
+            "open_issues": 274,
             "owner": "TransformerOptimus",
             "repo": "SuperAGI",
-            "stars": 17757,
+            "stars": 17764,
             "topics": [
               "agents",
               "agi",
@@ -108,7 +108,7 @@
         {
           "node_type": "item",
           "title": "evolver",
-          "description": "The GEP-powered self-evolution engine for AI agents. Genome Evolution Protocol enables agents to evolve autonomously via mutation and selection. by @EvoMap (8,750 stars)",
+          "description": "The GEP-powered self-evolution engine for AI agents. Genome Evolution Protocol enables agents to evolve autonomously via mutation and selection. by @EvoMap (8,729 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -117,11 +117,11 @@
             "id": 1147063571,
             "language": "JavaScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T04:24:27Z",
-            "open_issues": 40,
+            "last_commit": "2026-12-25T15:42:57Z",
+            "open_issues": 41,
             "owner": "EvoMap",
             "repo": "evolver",
-            "stars": 8751,
+            "stars": 8730,
             "topics": [
               "a2a",
               "agent-evolution",
@@ -150,40 +150,96 @@
         {
           "node_type": "item",
           "title": "OpenEvolve",
-          "description": "Open-source evolutionary coding agent inspired by AlphaEvolve. Evolves code solutions through LLM-driven mutation and selection. by @algorithmicsuperintelligence (7,916 stars)",
+          "description": "Open-source evolutionary coding agent inspired by AlphaEvolve. Evolves code solutions through LLM-driven mutation and selection. by @algorithmicsuperintelligence (8,094 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Open-source implementation of AlphaEvolve",
-            "homepage": null,
+            "description": "Open-source implementation of AlphaEvolve: an evolutionary coding agent that uses LLMs to discover and optimize algorithms for any problem you can score",
+            "homepage": "https://pypi.org/project/openevolve/",
             "id": 984096689,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T06:45:38Z",
-            "open_issues": 107,
+            "last_commit": "2026-12-29T20:38:49Z",
+            "open_issues": 102,
             "owner": "algorithmicsuperintelligence",
             "repo": "openevolve",
-            "stars": 7921,
+            "stars": 8155,
             "topics": [
+              "algorithm-discovery",
               "alpha-evolve",
-              "alphacode",
               "alphaevolve",
+              "automl",
+              "code-optimization",
               "coding-agent",
               "deepmind",
-              "deepmind-lab",
-              "discovery",
-              "distributed-evolutionary-algorithms",
               "evolutionary-algorithms",
               "evolutionary-computation",
               "genetic-algorithm",
-              "genetic-algorithms",
-              "iterative-methods",
-              "iterative-refinement",
-              "llm-engineering",
+              "genetic-programming",
+              "large-language-models",
+              "llm",
               "llm-ensemble",
-              "llm-inference",
+              "map-elites",
               "openevolve",
-              "optimize"
+              "optimization",
+              "program-synthesis",
+              "quality-diversity",
+              "scientific-discovery"
+            ]
+          },
+          "first_seen": "2026-08-28T23:31:13.719Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Reef",
+          "description": "Continual learning infra for self-improving agents. Serves agent traffic, turns matched feedback into model-weight or harness updates, and publishes accepted updates as versioned artifacts. by @Human-Agent-Society (7,617 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Infrastructure for continually self‑improving agents",
+            "homepage": "https://reefinfra.ai",
+            "id": 1351879111,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-30T03:51:00Z",
+            "open_issues": 512,
+            "owner": "Human-Agent-Society",
+            "repo": "reef",
+            "stars": 7626,
+            "topics": [
+              "agent-infrastructure",
+              "ai-agents",
+              "continual-learning",
+              "inference",
+              "llm",
+              "llm-training",
+              "reinforcement-learning",
+              "self-improving-agents"
+            ]
+          },
+          "first_seen": "2026-09-04T17:33:37.628Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Agents (aiwaves)",
+          "description": "An open-source framework for data-centric, self-evolving autonomous language agents. by @aiwaves-cn (5,964 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "An Open-source Framework for Data-centric, Self-evolving Autonomous Language Agents",
+            "homepage": null,
+            "id": 667645956,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2024-09-26T03:12:53Z",
+            "open_issues": 68,
+            "owner": "aiwaves-cn",
+            "repo": "agents",
+            "stars": 5963,
+            "topics": [
+              "autonomous-agents",
+              "language-model",
+              "llm"
             ]
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -191,7 +247,7 @@
         {
           "node_type": "item",
           "title": "Orkas",
-          "description": "Local-first multi-agent desktop application whose specialist agents improve through reflection and crystallize successful approaches into private reusable skills. by @Orkas-AI (7,683 stars)",
+          "description": "Local-first multi-agent desktop application whose specialist agents improve through reflection and crystallize successful approaches into private reusable skills. by @Orkas-AI (6,476 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -200,11 +256,11 @@
             "id": 1224575142,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T07:32:37Z",
-            "open_issues": 24,
+            "last_commit": "2026-12-29T22:31:45Z",
+            "open_issues": 31,
             "owner": "Orkas-AI",
             "repo": "Orkas",
-            "stars": 7685,
+            "stars": 5538,
             "topics": [
               "agent-collaboration",
               "agent-harness",
@@ -232,63 +288,38 @@
         },
         {
           "node_type": "item",
-          "title": "Reef",
-          "description": "Continual learning infra for self-improving agents. Serves agent traffic, turns matched feedback into model-weight or harness updates, and publishes accepted updates as versioned artifacts. by @Human-Agent-Society (7,563 stars)",
+          "title": "Letta Code",
+          "description": "Memory-first coding agent by Letta that continuously learns and self-improves from experience. by @letta-ai (4,058 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Infrastructure for continually self‑improving agents",
-            "homepage": "https://reefinfra.ai",
-            "id": 1351879111,
-            "language": "Python",
+            "description": "Agents that self-improve with experience",
+            "homepage": "https://www.letta.com/agent",
+            "id": 1082960574,
+            "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T11:23:29Z",
-            "open_issues": 286,
-            "owner": "Human-Agent-Society",
-            "repo": "reef",
-            "stars": 7560,
+            "last_commit": "2026-12-30T01:36:31Z",
+            "open_issues": 49,
+            "owner": "letta-ai",
+            "repo": "letta-code",
+            "stars": 4102,
             "topics": [
-              "agent-infrastructure",
-              "ai-agents",
+              "agent-memory",
+              "ai",
+              "claude",
+              "codex",
               "continual-learning",
-              "inference",
-              "llm",
-              "llm-training",
-              "reinforcement-learning",
-              "self-improving-agents"
+              "letta",
+              "memgpt",
+              "stateful-agents"
             ]
           },
-          "first_seen": "2026-09-04T17:33:37.628Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Agents (aiwaves)",
-          "description": "An open-source framework for data-centric, self-evolving autonomous language agents. by @aiwaves-cn (5,963 stars)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "An Open-source Framework for Data-centric, Self-evolving Autonomous Language Agents",
-            "homepage": null,
-            "id": 667645956,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2024-09-26T03:12:53Z",
-            "open_issues": 68,
-            "owner": "aiwaves-cn",
-            "repo": "agents",
-            "stars": 5963,
-            "topics": [
-              "autonomous-agents",
-              "language-model",
-              "llm"
-            ]
-          },
-          "first_seen": "2026-08-28T23:31:13.719Z"
+          "first_seen": "2026-12-30T04:03:09.876Z"
         },
         {
           "node_type": "item",
           "title": "EvoAgentX",
-          "description": "Automated framework for evolving agentic workflows. Optimizes agent prompts, tools, and pipelines via evolutionary algorithms. by @ANative-Lab (3,450 stars)",
+          "description": "Automated framework for evolving agentic workflows. Optimizes agent prompts, tools, and pipelines via evolutionary algorithms. by @ANative-Lab (3,473 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -298,10 +329,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-10-31T01:50:36Z",
-            "open_issues": 47,
+            "open_issues": 54,
             "owner": "ANative-Lab",
             "repo": "EvoAgentX",
-            "stars": 3450,
+            "stars": 3478,
             "topics": [
               "agent",
               "ai",
@@ -321,7 +352,7 @@
         {
           "node_type": "item",
           "title": "HyperAgents",
-          "description": "Self-referential self-improving agents by Meta. DGM-Hyperagents add an optimization layer so agents edit their own improvement process. by @facebookresearch (2,940 stars)",
+          "description": "Self-referential self-improving agents by Meta. DGM-Hyperagents add an optimization layer so agents edit their own improvement process. by @facebookresearch (3,002 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -334,7 +365,7 @@
             "open_issues": 29,
             "owner": "facebookresearch",
             "repo": "HyperAgents",
-            "stars": 2940,
+            "stars": 3019,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -342,7 +373,7 @@
         {
           "node_type": "item",
           "title": "SIA",
-          "description": "Self-improving AI framework that autonomously optimizes the performance of any AI system through iterative evaluation and refinement. by @hexo-ai (2,176 stars)",
+          "description": "Self-improving AI framework that autonomously optimizes the performance of any AI system through iterative evaluation and refinement. by @hexo-ai (2,183 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -355,7 +386,7 @@
             "open_issues": 19,
             "owner": "hexo-ai",
             "repo": "sia",
-            "stars": 2177,
+            "stars": 2185,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -363,7 +394,7 @@
         {
           "node_type": "item",
           "title": "Ouroboros",
-          "description": "Self-developing general-purpose agent with persistent identity and memory, reviewed changes to its own implementation, and desktop and headless interfaces. by @razzant (1,741 stars)",
+          "description": "Self-developing general-purpose agent with persistent identity and memory, reviewed changes to its own implementation, and desktop and headless interfaces. by @razzant (1,837 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -372,11 +403,11 @@
             "id": 1155766506,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T11:21:05Z",
-            "open_issues": 415,
+            "last_commit": "2026-12-30T03:35:14Z",
+            "open_issues": 286,
             "owner": "razzant",
             "repo": "ouroboros",
-            "stars": 1743,
+            "stars": 1861,
             "topics": [
               "agentic-ai",
               "ai-agent",
@@ -404,8 +435,42 @@
         },
         {
           "node_type": "item",
+          "title": "EvoOntology",
+          "description": "Self-evolving ontology layer for data agents to continuously refine domain schemas and reasoning. by @ruc-datalab (1,454 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "EvoOntology: A Self-Evolving Ontology Layer for Data Agents ⚙️ EvoOntology插件为Claude Code/Codex 建立&进化本体层",
+            "homepage": null,
+            "id": 1370752473,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-11-29T09:07:18Z",
+            "open_issues": 21,
+            "owner": "ruc-datalab",
+            "repo": "EvoOntology",
+            "stars": 1481,
+            "topics": [
+              "agent",
+              "agentic-ai",
+              "claude-code",
+              "codex",
+              "data-analysis",
+              "data-science",
+              "harness",
+              "llm",
+              "llm-agents",
+              "ontology",
+              "plugin",
+              "self-evolving"
+            ]
+          },
+          "first_seen": "2026-12-30T04:03:09.876Z"
+        },
+        {
+          "node_type": "item",
           "title": "Agent0",
-          "description": "Self-evolving agent framework from UNC/Salesforce/Stanford. Improves without human-curated datasets via curriculum and executor agent competition. by @aiming-lab (1,296 stars)",
+          "description": "Self-evolving agent framework from UNC/Salesforce/Stanford. Improves without human-curated datasets via curriculum and executor agent competition. by @aiming-lab (1,299 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -415,18 +480,52 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-07-10T07:54:20Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "aiming-lab",
             "repo": "Agent0",
-            "stars": 1296,
+            "stars": 1298,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
         },
         {
           "node_type": "item",
+          "title": "AntOmniEvo",
+          "description": "Auto-evolution framework by Ant Research for continuous automated algorithm discovery and optimization. by @ant-research (1,233 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "An auto-evolution framework that optimizes anything — your 7×24 team of algorithm engineers.",
+            "homepage": null,
+            "id": 1370888240,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-30T02:45:43Z",
+            "open_issues": 1,
+            "owner": "inclusionAI",
+            "repo": "AntOmniEvo",
+            "stars": 1234,
+            "topics": [
+              "agent",
+              "agent-evolution",
+              "agentic",
+              "auto-optimization",
+              "automation",
+              "evolutionary-algorithms",
+              "framework",
+              "llm-agent",
+              "loop-engineering",
+              "multi-agent",
+              "rsi-ai",
+              "self-improvement"
+            ]
+          },
+          "first_seen": "2026-12-30T04:03:09.876Z"
+        },
+        {
+          "node_type": "item",
           "title": "A-Evolve",
-          "description": "The PyTorch for Agentic AI. Open-source infrastructure that evolves any agent across any domain with zero human intervention. #1 on MCP-Atlas (79.4%). by @A-EVO-Lab (869 stars)",
+          "description": "The PyTorch for Agentic AI. Open-source infrastructure that evolves any agent across any domain with zero human intervention. #1 on MCP-Atlas (79.4%). by @A-EVO-Lab (883 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -436,10 +535,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-06T00:54:46Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "A-EVO-Lab",
             "repo": "a-evolve",
-            "stars": 869,
+            "stars": 888,
             "topics": [
               "agents",
               "continual-learning",
@@ -455,7 +554,7 @@
         {
           "node_type": "item",
           "title": "agent-qa",
-          "description": "Self-improving QA agent for natural-language web and mobile tests, using persistent run memory to adapt to UI changes and catch regressions. Source-available under FSL-1.1-ALv2: use is permitted except to provide a competing commercial product or service, and each release converts to Apache-2.0 after two years. by @vostride (830 stars)",
+          "description": "Self-improving QA agent for natural-language web and mobile tests, using persistent run memory to adapt to UI changes and catch regressions. Source-available under FSL-1.1-ALv2: use is permitted except to provide a competing commercial product or service, and each release converts to Apache-2.0 after two years. by @vostride (845 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -463,12 +562,12 @@
             "homepage": "https://vostride.com",
             "id": 1232322871,
             "language": "TypeScript",
-            "license": "NOASSERTION",
-            "last_commit": "2026-12-02T11:23:30Z",
-            "open_issues": 6,
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-29T20:14:41Z",
+            "open_issues": 7,
             "owner": "vostride",
-            "repo": "agent-qa",
-            "stars": 830,
+            "repo": "vostride",
+            "stars": 848,
             "topics": [
               "ai-agents",
               "ai-testing",
@@ -497,7 +596,7 @@
         {
           "node_type": "item",
           "title": "SEAgent",
-          "description": "Self-Evolving Computer Use Agent with Autonomous Learning from Experience. by @SunzeY (264 stars)",
+          "description": "Self-Evolving Computer Use Agent with Autonomous Learning from Experience. by @SunzeY (267 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -510,7 +609,7 @@
             "open_issues": 1,
             "owner": "SunzeY",
             "repo": "SEAgent",
-            "stars": 264,
+            "stars": 266,
             "topics": [
               "agent",
               "computer-use-agent",
@@ -527,7 +626,7 @@
         {
           "node_type": "item",
           "title": "AgentDescent",
-          "description": "Parallel, asynchronous optimizer for self-evolving agents: workers propose diffs to a shared library of skills, prompts and harnesses, and an aggregator resolves conflicts and accepts merges on a Beta posterior over held-out reward. by @Birfy (15 stars)",
+          "description": "Parallel, asynchronous optimizer for self-evolving agents: workers propose diffs to a shared library of skills, prompts and harnesses, and an aggregator resolves conflicts and accepts merges on a Beta posterior over held-out reward. by @Birfy (20 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -540,10 +639,46 @@
             "open_issues": 0,
             "owner": "Birfy",
             "repo": "agentdescent",
-            "stars": 15,
+            "stars": 23,
             "topics": []
           },
           "first_seen": "2026-11-05T21:00:22.238Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Habitat",
+          "description": "Local environment where open-weight agents steer their own activations and choose which of their experiences to train into LoRA adapters for later sessions. by @EigenformAI (17 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A set of tools to let agents control their own activations and fine-tune themselves on the results, and an environment to do it in.",
+            "homepage": "https://www.eigenform.ai/habitat",
+            "id": 1482943872,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-29T19:39:25Z",
+            "open_issues": 3,
+            "owner": "EigenformAI",
+            "repo": "habitat",
+            "stars": 20,
+            "topics": [
+              "activation-probing",
+              "activation-steering",
+              "agent-framework",
+              "agent-memory",
+              "agent-orchestration",
+              "agent-skills",
+              "agentic-ai",
+              "agents",
+              "ai",
+              "control-vectors",
+              "lora",
+              "lora-fine-tuning",
+              "lora-training",
+              "steering-vectors"
+            ]
+          },
+          "first_seen": "2026-12-30T04:03:09.876Z"
         },
         {
           "node_type": "item",
@@ -593,7 +728,7 @@
         {
           "node_type": "item",
           "title": "Mem0",
-          "description": "Production-ready AI agent memory with scalable long-term memory. 26% improvement over baseline on LOCOMO benchmark with 91% latency reduction. by @mem0ai (69,908 stars)",
+          "description": "Production-ready AI agent memory with scalable long-term memory. 26% improvement over baseline on LOCOMO benchmark with 91% latency reduction. by @mem0ai (70,858 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -602,11 +737,11 @@
             "id": 656099147,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T15:43:44Z",
-            "open_issues": 1049,
+            "last_commit": "2026-12-16T11:30:24Z",
+            "open_issues": 1329,
             "owner": "mem0ai",
             "repo": "mem0",
-            "stars": 69926,
+            "stars": 71155,
             "topics": [
               "agentic-memory",
               "agentic-memory-system",
@@ -629,20 +764,20 @@
         {
           "node_type": "item",
           "title": "Cognee",
-          "description": "Knowledge engine for AI agent memory. Build and query knowledge graphs from unstructured data in 6 lines of code. by @topoteretes (33,794 stars)",
+          "description": "Knowledge engine for AI agent memory. Build and query knowledge graphs from unstructured data in 6 lines of code. by @topoteretes (34,142 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free",
+            "description": "Cognee: AI Memory for Agents",
             "homepage": "https://www.cognee.ai",
             "id": 679343504,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T12:22:03Z",
-            "open_issues": 1169,
+            "last_commit": "2026-12-28T21:09:08Z",
+            "open_issues": 612,
             "owner": "topoteretes",
             "repo": "cognee",
-            "stars": 33799,
+            "stars": 34304,
             "topics": [
               "agent-memory",
               "agent-skills",
@@ -670,7 +805,7 @@
         {
           "node_type": "item",
           "title": "TencentDB Agent Memory",
-          "description": "Fully local long-term memory for AI agents via a four-tier progressive storage architecture, from Tencent Cloud. by @TencentCloud (31,307 stars)",
+          "description": "Fully local long-term memory for AI agents via a four-tier progressive storage architecture, from Tencent Cloud. by @TencentCloud (31,630 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -679,11 +814,11 @@
             "id": 1203558071,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T12:19:12Z",
-            "open_issues": 874,
+            "last_commit": "2026-12-30T02:10:01Z",
+            "open_issues": 707,
             "owner": "TencentCloud",
             "repo": "TencentDB-Agent-Memory",
-            "stars": 31313,
+            "stars": 31745,
             "topics": [
               "agent",
               "ai-agent",
@@ -701,20 +836,20 @@
         {
           "node_type": "item",
           "title": "agentmemory",
-          "description": "Persistent, benchmark-tuned memory for coding agents (Claude Code, Cursor, Copilot CLI, Codex, and any MCP client). Remembers context across sessions so you stop re-explaining. by @rohitg00 (30,728 stars)",
+          "description": "Persistent, benchmark-tuned memory for coding agents (Claude Code, Cursor, Copilot CLI, Codex, and any MCP client). Remembers context across sessions so you stop re-explaining. by @rohitg00 (31,060 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
             "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
-            "homepage": "https://www.agent-memory.dev/docs",
+            "homepage": "https://www.agent-memory.dev",
             "id": 1166408297,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T06:23:29Z",
-            "open_issues": 409,
+            "last_commit": "2026-12-30T03:39:29Z",
+            "open_issues": 291,
             "owner": "rohitg00",
             "repo": "agentmemory",
-            "stars": 30732,
+            "stars": 31191,
             "topics": [
               "agentmemory",
               "agents",
@@ -732,7 +867,9 @@
               "omp",
               "openclaw",
               "opencode",
-              "pi"
+              "orca-plugin",
+              "pi",
+              "rex-plugin"
             ]
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -740,7 +877,7 @@
         {
           "node_type": "item",
           "title": "Letta",
-          "description": "Platform for building stateful agents with advanced self-editing memory. Formerly MemGPT. by @letta-ai (25,617 stars)",
+          "description": "Platform for building stateful agents with advanced self-editing memory. Formerly MemGPT. by @letta-ai (25,803 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -750,10 +887,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-10-18T22:28:04Z",
-            "open_issues": 1,
+            "open_issues": 0,
             "owner": "letta-ai",
             "repo": "letta",
-            "stars": 25618,
+            "stars": 25872,
             "topics": [
               "ai",
               "ai-agents",
@@ -766,7 +903,7 @@
         {
           "node_type": "item",
           "title": "Memvid",
-          "description": "Single-file memory layer for AI Agents in Rust. +35% SOTA on LoCoMo with ultra-low latency (0.025ms P50). by @memvid (17,443 stars)",
+          "description": "Single-file memory layer for AI Agents in Rust. +35% SOTA on LoCoMo with ultra-low latency (0.025ms P50). by @memvid (17,467 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -776,10 +913,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-07-14T14:39:07Z",
-            "open_issues": 46,
+            "open_issues": 48,
             "owner": "memvid",
             "repo": "memvid",
-            "stars": 17447,
+            "stars": 17578,
             "topics": [
               "ai",
               "context",
@@ -808,20 +945,20 @@
         {
           "node_type": "item",
           "title": "memU",
-          "description": "Memory system for 24/7 proactive agents. Persistent memory across sessions and platforms. by @NevaMind-AI (14,647 stars)",
+          "description": "Memory system for 24/7 proactive agents. Persistent memory across sessions and platforms. by @NevaMind-AI (14,684 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
             "description": "Personal memory across agents",
-            "homepage": "https://memu.pro",
+            "homepage": "https://docs.memu.pro",
             "id": 1028070615,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T06:34:34Z",
-            "open_issues": 130,
+            "last_commit": "2026-12-29T13:23:37Z",
+            "open_issues": 194,
             "owner": "NevaMind-AI",
             "repo": "memU",
-            "stars": 14650,
+            "stars": 14699,
             "topics": [
               "agent-memory",
               "claude-skills",
@@ -839,37 +976,40 @@
         },
         {
           "node_type": "item",
-          "title": "EverMemOS",
-          "description": "Long-term memory for 24/7 AI agents across LLMs and platforms. by @EverMind-AI (14,035 stars)",
+          "title": "EverOS",
+          "description": "Shared, local-first Markdown memory for AI agents with SQLite and LanceDB indexes, MCP/plugins, and reusable SKILL.md files. by @EverMind-AI (14,139 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
+            "description": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness.",
             "homepage": "https://evermind.ai/everos",
             "id": 1085086903,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T12:03:59Z",
-            "open_issues": 57,
+            "last_commit": "2026-12-29T22:27:07Z",
+            "open_issues": 112,
             "owner": "EverMind-AI",
             "repo": "EverOS",
-            "stars": 14038,
+            "stars": 14232,
             "topics": [
               "agent-memory",
               "agentic-ai",
-              "ai",
-              "chats",
-              "clawdbot",
-              "clawdbot-skill",
+              "ai-agents",
+              "claude-code",
+              "codex",
+              "context-engineering",
               "deepseek-harness",
               "dsh",
               "dsh-plugin",
               "llm",
+              "local-first",
               "long-term-memory",
+              "markdown",
               "mcp",
               "memory",
               "memory-management",
-              "python3",
+              "nemo-relay",
+              "openclaw",
               "rag",
               "skills"
             ]
@@ -879,7 +1019,7 @@
         {
           "node_type": "item",
           "title": "holaOS",
-          "description": "Agent environment for long-horizon work, continuity, and self-evolution. by @holaboss-ai (11,327 stars)",
+          "description": "Agent environment for long-horizon work, continuity, and self-evolution. by @holaboss-ai (11,258 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -889,10 +1029,10 @@
             "language": "TypeScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-21T09:09:49Z",
-            "open_issues": 12,
+            "open_issues": 11,
             "owner": "holaboss-ai",
             "repo": "holaOS",
-            "stars": 11329,
+            "stars": 11262,
             "topics": [
               "agent",
               "agent-harness",
@@ -921,7 +1061,7 @@
         {
           "node_type": "item",
           "title": "honcho",
-          "description": "Memory library for building stateful agents with user context management. by @plastic-labs (8,366 stars)",
+          "description": "Memory library for building stateful agents with user context management. by @plastic-labs (8,592 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -930,11 +1070,11 @@
             "id": 689777286,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T00:18:32Z",
-            "open_issues": 211,
+            "last_commit": "2026-12-29T21:32:46Z",
+            "open_issues": 174,
             "owner": "plastic-labs",
             "repo": "honcho",
-            "stars": 8371,
+            "stars": 8641,
             "topics": [
               "agent-memory",
               "agentic-rag",
@@ -953,7 +1093,7 @@
         {
           "node_type": "item",
           "title": "ChatLab",
-          "description": "Rediscover your social memories with local, AI-powered analysis. 本地化的聊天记录分析工具，通过 AI Agent 回顾你的社交记忆。. by @ChatLab (7,713 stars)",
+          "description": "Rediscover your social memories with local, AI-powered analysis. 本地化的聊天记录分析工具，通过 AI Agent 回顾你的社交记忆。. by @ChatLab (7,825 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -962,11 +1102,11 @@
             "id": 1104370536,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T09:12:43Z",
+            "last_commit": "2026-12-30T03:30:03Z",
             "open_issues": 18,
             "owner": "ChatLab",
             "repo": "ChatLab",
-            "stars": 7715,
+            "stars": 7851,
             "topics": [
               "ai-agent",
               "chat-analyzer",
@@ -981,7 +1121,7 @@
         {
           "node_type": "item",
           "title": "memgraph",
-          "description": "High-performance open-source in-memory graph database for GraphRAG, AI memory, agentic AI, and real-time graph analytics. Cypher-compatible, built in C++. by @memgraph (4,684 stars)",
+          "description": "High-performance open-source in-memory graph database for GraphRAG, AI memory, agentic AI, and real-time graph analytics. Cypher-compatible, built in C++. by @memgraph (4,714 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -990,11 +1130,11 @@
             "id": 297302063,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T12:19:14Z",
-            "open_issues": 994,
+            "last_commit": "2026-12-29T13:55:35Z",
+            "open_issues": 1033,
             "owner": "memgraph",
             "repo": "memgraph",
-            "stars": 4684,
+            "stars": 4718,
             "topics": [
               "ai",
               "ai-agents",
@@ -1018,7 +1158,7 @@
         {
           "node_type": "item",
           "title": "ReMe",
-          "description": "Memory management kit for agents. File-based and vector-based memory systems. SOTA on LoCoMo and HaluMem benchmarks. by @agentscope-ai (3,881 stars)",
+          "description": "Memory management kit for agents. File-based and vector-based memory systems. SOTA on LoCoMo and HaluMem benchmarks. by @agentscope-ai (3,948 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1027,23 +1167,30 @@
             "id": 849121458,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T05:26:00Z",
-            "open_issues": 64,
+            "last_commit": "2026-12-29T08:15:25Z",
+            "open_issues": 16,
             "owner": "agentscope-ai",
             "repo": "ReMe",
-            "stars": 3883,
+            "stars": 3977,
             "topics": [
-              "agent",
+              "agent-memory",
+              "agentscope",
               "ai-agents",
-              "dsh-plugin",
-              "hermes-plugin",
+              "claude-code",
+              "codex",
+              "context-engineering",
+              "context-management",
+              "hermes-agent",
+              "long-term-memory",
+              "markdown",
+              "mcp",
               "memory",
-              "memoryscope",
-              "openclaw-plugin",
+              "openclaw",
               "proactive",
+              "python",
               "qwenpaw",
-              "rag",
-              "reme"
+              "reme",
+              "shell"
             ]
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -1051,7 +1198,7 @@
         {
           "node_type": "item",
           "title": "MemMachine",
-          "description": "Universal memory layer for AI agents. Episodic (graph-based), profile (SQL), and working memory with scalable storage and retrieval. by @MemMachine (3,097 stars)",
+          "description": "Universal memory layer for AI agents. Episodic (graph-based), profile (SQL), and working memory with scalable storage and retrieval. by @MemMachine (3,099 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1060,11 +1207,11 @@
             "id": 1038686658,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T00:46:05Z",
-            "open_issues": 319,
+            "last_commit": "2026-12-29T22:12:50Z",
+            "open_issues": 373,
             "owner": "MemMachine",
             "repo": "MemMachine",
-            "stars": 3097,
+            "stars": 3103,
             "topics": [
               "agent",
               "agentic-ai",
@@ -1092,7 +1239,7 @@
         {
           "node_type": "item",
           "title": "datachain",
-          "description": "Operational data context layer for AI agents providing typed and versioned datasets over multimodal content. by @datachain-ai (2,833 stars)",
+          "description": "Operational data context layer for AI agents providing typed and versioned datasets over multimodal content. by @datachain-ai (2,834 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1101,11 +1248,11 @@
             "id": 820144741,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T09:40:31Z",
-            "open_issues": 146,
+            "last_commit": "2026-12-30T02:43:09Z",
+            "open_issues": 99,
             "owner": "datachain-ai",
             "repo": "datachain",
-            "stars": 2833,
+            "stars": 2834,
             "topics": [
               "ai-agents",
               "claude-code",
@@ -1124,21 +1271,63 @@
         },
         {
           "node_type": "item",
-          "title": "deja-vu",
-          "description": "Local cross-agent session memory that indexes existing coding-agent transcripts for search, handoff, and code recovery via CLI and MCP. by @vshulcz (1,718 stars)",
+          "title": "Mirabase",
+          "description": "Open-source context system where memories from versioned files and conversations cite their source version and sentence and update when a file changes; each task gets one cited context pack. by @mirabase (1,270 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Claude Code, Codex & Cursor memory — local MCP memory, session history search & coding agent handoff.",
+            "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+            "homepage": "https://mirabase.io",
+            "id": 1486824926,
+            "language": "TypeScript",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-30T03:14:49Z",
+            "open_issues": 216,
+            "owner": "mirabase",
+            "repo": "mirabase",
+            "stars": 2081,
+            "topics": [
+              "agent-context",
+              "agent-memory",
+              "agentic-rag",
+              "ai-agents",
+              "ai-memory",
+              "claude-code",
+              "codex",
+              "context-database",
+              "context-engineering",
+              "knowledge-base",
+              "langchain",
+              "llm",
+              "long-term-memory",
+              "mcp",
+              "mcp-server",
+              "memory-management",
+              "multi-agent",
+              "rag",
+              "self-hosted",
+              "versioning"
+            ]
+          },
+          "first_seen": "2026-12-30T04:03:09.876Z"
+        },
+        {
+          "node_type": "item",
+          "title": "deja-vu",
+          "description": "Local cross-agent session memory that indexes existing coding-agent transcripts for search, handoff, and code recovery via CLI and MCP. by @vshulcz (1,975 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
             "homepage": "https://vshulcz.github.io/deja-vu/",
             "id": 1300173275,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-02T12:08:52Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-29T21:52:10Z",
+            "open_issues": 29,
             "owner": "vshulcz",
             "repo": "deja-vu",
-            "stars": 1722,
+            "stars": 2053,
             "topics": [
               "agent-memory",
               "claude-code",
@@ -1153,8 +1342,8 @@
               "gemini-cli-extension",
               "kimi-code",
               "llm-memory",
+              "magpie-plugin",
               "mcp",
-              "memory",
               "openclaw",
               "opencode",
               "qwen-code",
@@ -1167,7 +1356,7 @@
         {
           "node_type": "item",
           "title": "nocturne_memory",
-          "description": "Lightweight, rollbackable Long-Term Memory Server for MCP Agents with graph-like structured memory. by @Dataojitori (1,443 stars)",
+          "description": "Lightweight, rollbackable Long-Term Memory Server for MCP Agents with graph-like structured memory. by @Dataojitori (1,458 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1176,11 +1365,11 @@
             "id": 1122669244,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-03T20:01:16Z",
-            "open_issues": 6,
+            "last_commit": "2026-12-14T10:59:00Z",
+            "open_issues": 1,
             "owner": "Dataojitori",
             "repo": "nocturne_memory",
-            "stars": 1443,
+            "stars": 1458,
             "topics": [
               "agentic-ai",
               "ai-identity",
@@ -1206,7 +1395,7 @@
         {
           "node_type": "item",
           "title": "Awesome-AI-Memory",
-          "description": "Curated knowledge base on AI memory for LLMs and agents, covering long-term memory, reasoning, retrieval, and system design. by @IAAR-Shanghai (1,331 stars)",
+          "description": "Curated knowledge base on AI memory for LLMs and agents, covering long-term memory, reasoning, retrieval, and system design. by @IAAR-Shanghai (1,344 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1215,11 +1404,11 @@
             "id": 1107721554,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T02:52:25Z",
-            "open_issues": 27,
+            "last_commit": "2026-12-21T02:39:52Z",
+            "open_issues": 33,
             "owner": "IAAR-Shanghai",
             "repo": "Awesome-AI-Memory",
-            "stars": 1331,
+            "stars": 1347,
             "topics": [
               "agent-memory",
               "ai-memory",
@@ -1239,7 +1428,7 @@
         {
           "node_type": "item",
           "title": "Mem9",
-          "description": "Unlimited persistent memory layer for AI agents. Cloud-synced memory across sessions and tools. by @mem9-ai (1,235 stars)",
+          "description": "Unlimited persistent memory layer for AI agents. Cloud-synced memory across sessions and tools. by @mem9-ai (1,238 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1248,11 +1437,11 @@
             "id": 1175756746,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-04T08:25:06Z",
-            "open_issues": 97,
+            "last_commit": "2026-12-30T03:44:53Z",
+            "open_issues": 101,
             "owner": "mem9-ai",
             "repo": "mem9",
-            "stars": 1235,
+            "stars": 1238,
             "topics": [
               "dsh-plugin"
             ]
@@ -1262,7 +1451,7 @@
         {
           "node_type": "item",
           "title": "Awesome-Agent-Memory",
-          "description": "Curated systems, benchmarks, and papers on memory for LLMs/MLLMs -- long-term context, retrieval, and reasoning. by @TeleAI-UAGI (744 stars)",
+          "description": "Curated systems, benchmarks, and papers on memory for LLMs/MLLMs -- long-term context, retrieval, and reasoning. by @TeleAI-UAGI (763 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1271,11 +1460,11 @@
             "id": 1086124473,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T00:44:50Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-28T20:53:21Z",
+            "open_issues": 7,
             "owner": "TeleAI-UAGI",
             "repo": "Awesome-Agent-Memory",
-            "stars": 745,
+            "stars": 769,
             "topics": [
               "agent-memory",
               "ai-agent",
@@ -1298,7 +1487,7 @@
         {
           "node_type": "item",
           "title": "MemSkill",
-          "description": "Learning and evolving memory skills for self-evolving agents. Meta-memory that determines what to extract, remember, and forget. by @ViktorAxelsen (610 stars)",
+          "description": "Learning and evolving memory skills for self-evolving agents. Meta-memory that determines what to extract, remember, and forget. by @ViktorAxelsen (632 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1311,7 +1500,7 @@
             "open_issues": 7,
             "owner": "ViktorAxelsen",
             "repo": "MemSkill",
-            "stars": 610,
+            "stars": 632,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -1319,7 +1508,7 @@
         {
           "node_type": "item",
           "title": "Caura",
-          "description": "Governed shared memory for AI agent fleets with scoped recall, trust tiers, audit trails, and a knowledge graph over MCP. by @caura-ai (577 stars)",
+          "description": "Governed shared memory for AI agent fleets with scoped recall, trust tiers, audit trails, and a knowledge graph over MCP. by @caura-ai (581 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1328,11 +1517,11 @@
             "id": 1222639711,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T08:22:17Z",
-            "open_issues": 52,
+            "last_commit": "2026-12-28T01:16:17Z",
+            "open_issues": 50,
             "owner": "caura-ai",
             "repo": "caura",
-            "stars": 578,
+            "stars": 587,
             "topics": [
               "agent-memory",
               "agentic-ai",
@@ -1356,7 +1545,7 @@
         {
           "node_type": "item",
           "title": "TeleMem",
-          "description": "High-performance drop-in Mem0 replacement. 19% higher accuracy, 43% fewer tokens, and 2.1x speedup via narrative dynamic extraction. by @TeleAI-UAGI (496 stars)",
+          "description": "High-performance drop-in Mem0 replacement. 19% higher accuracy, 43% fewer tokens, and 2.1x speedup via narrative dynamic extraction. by @TeleAI-UAGI (499 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1365,11 +1554,11 @@
             "id": 1110317131,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T19:34:48Z",
+            "last_commit": "2026-12-29T15:31:16Z",
             "open_issues": 1,
             "owner": "TeleAI-UAGI",
             "repo": "telemem",
-            "stars": 496,
+            "stars": 502,
             "topics": [
               "agent",
               "agent-memory",
@@ -1393,8 +1582,50 @@
         },
         {
           "node_type": "item",
+          "title": "ClickHouse Loom",
+          "description": "Self-hosted memory server shared by a team's coding agents, with lessons linked to the functions and files they name and flagged when that code moves or changes. by @ClickHouse (393 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+            "homepage": "https://loom.clickhouse.com/docs",
+            "id": 1410331061,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-30T04:02:48Z",
+            "open_issues": 423,
+            "owner": "ClickHouse",
+            "repo": "loom",
+            "stars": 411,
+            "topics": [
+              "agent-memory",
+              "agentic-memory",
+              "ai-memory",
+              "claude-code",
+              "claude-code-plugin",
+              "clickhouse",
+              "code-intelligence",
+              "code-search",
+              "codex",
+              "codex-plugin",
+              "coding-agents",
+              "context-engineering",
+              "document-search",
+              "gemini-cli-extension",
+              "knowledge-base",
+              "long-term-memory",
+              "mcp",
+              "mcp-server",
+              "multi-agent",
+              "self-hosted"
+            ]
+          },
+          "first_seen": "2026-12-30T04:03:09.876Z"
+        },
+        {
+          "node_type": "item",
           "title": "Statewave",
-          "description": "Memory runtime that compiles agent events into reproducible, provenance-tagged context bundles. Self-hosted on Postgres + pgvector. by @smaramwbc (258 stars)",
+          "description": "Memory runtime that compiles agent events into reproducible, provenance-tagged context bundles. Self-hosted on Postgres + pgvector. by @smaramwbc (251 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1403,11 +1634,11 @@
             "id": 1219923941,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T12:36:43Z",
-            "open_issues": 43,
+            "last_commit": "2026-12-24T12:20:27Z",
+            "open_issues": 44,
             "owner": "smaramwbc",
             "repo": "statewave",
-            "stars": 258,
+            "stars": 254,
             "topics": [
               "agent-memory",
               "ai-agents",
@@ -1425,8 +1656,50 @@
         },
         {
           "node_type": "item",
+          "title": "Lobu",
+          "description": "Open-source context layer and ontology for AI agents that defines entities, relationships, segments, and metrics once so every agent reads them the same way, with shared permission-aware memory, live tools, and durable Automations. by @lobu-ai (245 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Open-source context layer and ontology for AI agents. Connect your company's tools and data, then define entities, relationships, segments, and metrics once so every agent reads them the same way. Shared permission-aware memory, live tools, approvals, and durable Automations.",
+            "homepage": "https://lobu.ai",
+            "id": 1026981142,
+            "language": "TypeScript",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-29T23:27:17Z",
+            "open_issues": 67,
+            "owner": "lobu-ai",
+            "repo": "lobu",
+            "stars": 254,
+            "topics": [
+              "agent",
+              "agent-infrastructure",
+              "agent-memory",
+              "ai-agents",
+              "ai-automation",
+              "chatgpt",
+              "claude",
+              "claude-code",
+              "codex",
+              "context-engineering",
+              "context-layer",
+              "knowledge-graph",
+              "llm",
+              "mcp",
+              "model-context-protocol",
+              "multi-agent",
+              "ontology",
+              "self-hosted",
+              "slack-bot",
+              "typescript"
+            ]
+          },
+          "first_seen": "2026-12-30T04:03:09.876Z"
+        },
+        {
+          "node_type": "item",
           "title": "Mnemoverse",
-          "description": "Persistent memory for AI agents over MCP. Hosted remote server with OAuth or local npx with a key; recall is re-ranked by feedback on whether a memory helped. by @mnemoverse (30 stars)",
+          "description": "Persistent memory for AI agents over MCP. Hosted remote server with OAuth or local npx with a key; recall is re-ranked by feedback on whether a memory helped. by @mnemoverse (31 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1435,11 +1708,11 @@
             "id": 1207193530,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-23T22:23:24Z",
+            "last_commit": "2026-12-30T01:18:12Z",
             "open_issues": 14,
             "owner": "mnemoverse",
             "repo": "mcp-memory-server",
-            "stars": 30,
+            "stars": 33,
             "topics": [
               "agent-memory",
               "ai-memory",
@@ -1467,7 +1740,7 @@
         {
           "node_type": "item",
           "title": "Awareness Local",
-          "description": "Local-first MCP memory server for AI coding agents with Markdown-backed cross-session memory, SQLite FTS5, and local embedding retrieval. by @everest-an (12 stars)",
+          "description": "Local-first MCP memory server for AI coding agents with Markdown-backed cross-session memory, SQLite FTS5, and local embedding retrieval. by @everest-an (13 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1476,11 +1749,11 @@
             "id": 1085951456,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T04:37:40Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-15T18:05:12Z",
+            "open_issues": 1,
             "owner": "everest-an",
             "repo": "Awareness-Market",
-            "stars": 12,
+            "stars": 13,
             "topics": [
               "agent-memory",
               "ai",
@@ -1514,7 +1787,7 @@
         {
           "node_type": "item",
           "title": "Google A2A",
-          "description": "Google's open Agent-to-Agent protocol. Enables agent discovery, secure collaboration, and long-running tasks while preserving agent opacity. by @a2aproject (26,776 stars)",
+          "description": "Google's open Agent-to-Agent protocol. Enables agent discovery, secure collaboration, and long-running tasks while preserving agent opacity. by @a2aproject (27,051 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1523,11 +1796,11 @@
             "id": 954873280,
             "language": "Shell",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T17:38:47Z",
-            "open_issues": 352,
+            "last_commit": "2026-12-16T11:10:35Z",
+            "open_issues": 445,
             "owner": "a2aproject",
             "repo": "A2A",
-            "stars": 26783,
+            "stars": 27124,
             "topics": [
               "a2a",
               "a2a-mcp",
@@ -1543,7 +1816,7 @@
         {
           "node_type": "item",
           "title": "mcp-use",
-          "description": "The fullstack MCP framework to develop MCP Apps for ChatGPT/Claude and MCP Servers for AI Agents. by @mcp-use (11,042 stars)",
+          "description": "The fullstack MCP framework to develop MCP Apps for ChatGPT/Claude and MCP Servers for AI Agents. by @mcp-use (11,095 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1552,11 +1825,11 @@
             "id": 956472076,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T02:32:53Z",
-            "open_issues": 145,
+            "last_commit": "2026-12-29T20:24:59Z",
+            "open_issues": 155,
             "owner": "mcp-use",
             "repo": "mcp-use",
-            "stars": 11044,
+            "stars": 11116,
             "topics": [
               "agent-plugins",
               "agentic-framework",
@@ -1585,7 +1858,7 @@
         {
           "node_type": "item",
           "title": "openagent",
-          "description": "Enterprise AI platform with MCP and A2A protocol management, knowledge base, and admin interface. by @the-open-agent (5,764 stars)",
+          "description": "Enterprise AI platform with MCP and A2A protocol management, knowledge base, and admin interface. by @the-open-agent (5,795 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1594,11 +1867,11 @@
             "id": 267749451,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T12:17:55Z",
-            "open_issues": 49,
+            "last_commit": "2026-12-19T18:03:18Z",
+            "open_issues": 60,
             "owner": "the-open-agent",
             "repo": "openagent",
-            "stars": 5765,
+            "stars": 5805,
             "topics": [
               "agent",
               "agentic",
@@ -1626,7 +1899,7 @@
         {
           "node_type": "item",
           "title": "ViteMCP",
-          "description": "A TypeScript framework for building MCP servers. by @punkpeye (3,288 stars)",
+          "description": "A TypeScript framework for building MCP servers. by @punkpeye (3,294 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1635,11 +1908,11 @@
             "id": 908799323,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T06:33:14Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-29T20:14:58Z",
+            "open_issues": 5,
             "owner": "punkpeye",
             "repo": "fastmcp",
-            "stars": 3289,
+            "stars": 3295,
             "topics": [
               "mcp",
               "sse"
@@ -1650,7 +1923,7 @@
         {
           "node_type": "item",
           "title": "arcade-mcp",
-          "description": "MCP server framework and tool-development library for building custom agent capabilities and authenticated tool calls. by @ArcadeAI (1,111 stars)",
+          "description": "MCP server framework and tool-development library for building custom agent capabilities and authenticated tool calls. by @ArcadeAI (1,124 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1659,11 +1932,11 @@
             "id": 792542977,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T00:47:56Z",
-            "open_issues": 72,
+            "last_commit": "2026-12-29T23:06:23Z",
+            "open_issues": 85,
             "owner": "ArcadeAI",
             "repo": "arcade-mcp",
-            "stars": 1112,
+            "stars": 1129,
             "topics": [
               "ai",
               "arcade",
@@ -1689,7 +1962,7 @@
         {
           "node_type": "item",
           "title": "AlphaSift",
-          "description": "Zero-dependency 14-tool read-only STDIO MCP server, portable SKILL.md, deterministic <= 35 negative-disclosure risk guardrail, and purged walk-forward verification for multi-market quantitative screening. by @ZhuLinsen (648 stars)",
+          "description": "Zero-dependency 14-tool read-only STDIO MCP server, portable SKILL.md, deterministic <= 35 negative-disclosure risk guardrail, and purged walk-forward verification for multi-market quantitative screening. by @ZhuLinsen (820 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1698,11 +1971,11 @@
             "id": 1208414797,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T10:45:53Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-29T22:34:23Z",
+            "open_issues": 9,
             "owner": "ZhuLinsen",
             "repo": "alphasift",
-            "stars": 653,
+            "stars": 850,
             "topics": [
               "a-shares",
               "agent-skill",
@@ -1731,7 +2004,7 @@
         {
           "node_type": "item",
           "title": "A2A x402",
-          "description": "A2A protocol extension adding x402 on-chain payments, letting agents monetize services over Agent-to-Agent calls. by @google-agentic-commerce (573 stars)",
+          "description": "A2A protocol extension adding x402 on-chain payments, letting agents monetize services over Agent-to-Agent calls. by @google-agentic-commerce (575 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1740,11 +2013,11 @@
             "id": 999635940,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T12:05:57Z",
-            "open_issues": 72,
+            "last_commit": "2026-12-28T04:36:01Z",
+            "open_issues": 78,
             "owner": "google-agentic-commerce",
             "repo": "a2a-x402",
-            "stars": 573,
+            "stars": 576,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -1761,8 +2034,8 @@
             "id": 1165654613,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T02:46:25Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-22T04:06:16Z",
+            "open_issues": 0,
             "owner": "EvoMap",
             "repo": "gep-mcp-server",
             "stars": 6,
@@ -1784,7 +2057,7 @@
         {
           "node_type": "item",
           "title": "dify",
-          "description": "Production-ready platform for building agentic AI workflows with visual orchestration. by @langgenius (162,265 stars)",
+          "description": "Production-ready platform for building agentic AI workflows with visual orchestration. by @langgenius (163,566 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1792,12 +2065,12 @@
             "homepage": "https://dify.ai",
             "id": 626805178,
             "language": "Python",
-            "license": "NOASSERTION",
-            "last_commit": "2026-12-02T12:16:20Z",
-            "open_issues": 1352,
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-30T03:31:43Z",
+            "open_issues": 1852,
             "owner": "langgenius",
             "repo": "dify",
-            "stars": 162285,
+            "stars": 163965,
             "topics": [
               "agent",
               "agentic-ai",
@@ -1812,7 +2085,6 @@
               "llm",
               "low-code",
               "mcp",
-              "nextjs",
               "no-code",
               "openai",
               "python",
@@ -1825,7 +2097,7 @@
         {
           "node_type": "item",
           "title": "LangChain",
-          "description": "Full-stack agent engineering platform with composable chains, tools, and memory integration. by @langchain-ai (150,265 stars)",
+          "description": "Full-stack agent engineering platform with composable chains, tools, and memory integration. by @langchain-ai (151,113 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1834,11 +2106,11 @@
             "id": 552661142,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T08:46:49Z",
-            "open_issues": 810,
+            "last_commit": "2026-12-30T00:06:47Z",
+            "open_issues": 894,
             "owner": "langchain-ai",
             "repo": "langchain",
-            "stars": 150285,
+            "stars": 151339,
             "topics": [
               "agents",
               "ai",
@@ -1867,7 +2139,7 @@
         {
           "node_type": "item",
           "title": "OpenHands",
-          "description": "Open platform for AI software developers as generalist agents. Autonomous coding, debugging, and deployment. by @OpenHands (94,719 stars)",
+          "description": "Open platform for AI software developers as generalist agents. Autonomous coding, debugging, and deployment. by @OpenHands (96,155 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1876,11 +2148,11 @@
             "id": 771302083,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T12:03:58Z",
-            "open_issues": 1251,
+            "last_commit": "2026-12-29T16:20:36Z",
+            "open_issues": 1556,
             "owner": "OpenHands",
             "repo": "OpenHands",
-            "stars": 94745,
+            "stars": 96685,
             "topics": [
               "agent",
               "artificial-intelligence",
@@ -1898,7 +2170,7 @@
         {
           "node_type": "item",
           "title": "CowAgent",
-          "description": "Super AI assistant based on LLMs with autonomous thinking, task planning, skill creation, and long-term memory. by @zhayujie (48,171 stars)",
+          "description": "Super AI assistant based on LLMs with autonomous thinking, task planning, skill creation, and long-term memory. by @zhayujie (48,466 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1907,11 +2179,11 @@
             "id": 522158088,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T11:45:13Z",
-            "open_issues": 78,
+            "last_commit": "2026-12-30T03:38:23Z",
+            "open_issues": 109,
             "owner": "zhayujie",
             "repo": "CowAgent",
-            "stars": 48175,
+            "stars": 48589,
             "topics": [
               "ai",
               "ai-agent",
@@ -1937,7 +2209,7 @@
         {
           "node_type": "item",
           "title": "langgraph",
-          "description": "Build resilient language agents as stateful graphs with persistence and streaming. by @langchain-ai (45,683 stars)",
+          "description": "Build resilient language agents as stateful graphs with persistence and streaming. by @langchain-ai (46,670 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1946,11 +2218,11 @@
             "id": 676672661,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T05:54:08Z",
-            "open_issues": 530,
+            "last_commit": "2026-12-30T03:39:14Z",
+            "open_issues": 572,
             "owner": "langchain-ai",
             "repo": "langgraph",
-            "stars": 45707,
+            "stars": 46989,
             "topics": [
               "agents",
               "ai",
@@ -1977,20 +2249,20 @@
         {
           "node_type": "item",
           "title": "agno",
-          "description": "Production-ready agent framework that turns agents into deployable services with multi-framework support. by @agno-agi (43,359 stars)",
+          "description": "Production-ready agent framework that turns agents into deployable services with multi-framework support. by @agno-agi (43,584 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "The self-managing agent platform",
+            "description": "The proactive agent platform",
             "homepage": "https://docs.agno.com",
             "id": 488641606,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T12:23:26Z",
-            "open_issues": 1994,
+            "last_commit": "2026-12-30T03:31:35Z",
+            "open_issues": 2204,
             "owner": "agno-agi",
             "repo": "agno",
-            "stars": 43361,
+            "stars": 43655,
             "topics": [
               "agents",
               "ai",
@@ -2004,7 +2276,7 @@
         {
           "node_type": "item",
           "title": "CoPaw",
-          "description": "Co Personal Agent Workstation built on AgentScope. Desktop agent platform with multi-agent collaboration and tool integration. by @agentscope-ai (38,390 stars)",
+          "description": "Co Personal Agent Workstation built on AgentScope. Desktop agent platform with multi-agent collaboration and tool integration. by @agentscope-ai (38,676 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2013,11 +2285,11 @@
             "id": 1165324947,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T08:24:15Z",
-            "open_issues": 1193,
+            "last_commit": "2026-12-29T03:50:20Z",
+            "open_issues": 1334,
             "owner": "agentscope-ai",
             "repo": "QwenPaw",
-            "stars": 38404,
+            "stars": 38832,
             "topics": [
               "agent",
               "agent-harness",
@@ -2042,7 +2314,7 @@
         {
           "node_type": "item",
           "title": "mastra",
-          "description": "TypeScript framework for building AI-powered applications with agent workflows and RAG. by @mastra-ai (29,954 stars)",
+          "description": "TypeScript framework for building AI-powered applications with agent workflows and RAG. by @mastra-ai (30,344 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2051,11 +2323,11 @@
             "id": 839037098,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T12:21:42Z",
-            "open_issues": 826,
+            "last_commit": "2026-12-30T02:36:10Z",
+            "open_issues": 908,
             "owner": "mastra-ai",
             "repo": "mastra",
-            "stars": 29965,
+            "stars": 30426,
             "topics": [
               "agents",
               "ai",
@@ -2077,7 +2349,7 @@
         {
           "node_type": "item",
           "title": "AgenticSeek",
-          "description": "Fully local autonomous agent with browsing, coding, and multi-agent capabilities. No API keys required. by @Fosowl (27,724 stars)",
+          "description": "Fully local autonomous agent with browsing, coding, and multi-agent capabilities. No API keys required. by @Fosowl (27,764 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2086,11 +2358,11 @@
             "id": 935604638,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-17T18:33:26Z",
-            "open_issues": 42,
+            "last_commit": "2026-12-24T13:58:39Z",
+            "open_issues": 53,
             "owner": "Fosowl",
             "repo": "agenticSeek",
-            "stars": 27724,
+            "stars": 27781,
             "topics": [
               "agentic-ai",
               "agents",
@@ -2107,7 +2379,7 @@
         {
           "node_type": "item",
           "title": "haystack",
-          "description": "Open-source AI orchestration framework for building context-engineered production applications. by @deepset-ai (27,149 stars)",
+          "description": "Open-source AI orchestration framework for building context-engineered production applications. by @deepset-ai (27,304 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2116,11 +2388,11 @@
             "id": 221654678,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T12:20:47Z",
-            "open_issues": 169,
+            "last_commit": "2026-12-29T16:09:23Z",
+            "open_issues": 254,
             "owner": "deepset-ai",
             "repo": "haystack",
-            "stars": 27151,
+            "stars": 27348,
             "topics": [
               "agent-framework",
               "agentic-ai",
@@ -2149,7 +2421,7 @@
         {
           "node_type": "item",
           "title": "Google ADK",
-          "description": "Open-source Python toolkit by Google for building, evaluating, and deploying sophisticated AI agents. by @google (22,476 stars)",
+          "description": "Open-source Python toolkit by Google for building, evaluating, and deploying sophisticated AI agents. by @google (22,797 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2158,11 +2430,11 @@
             "id": 958830659,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T02:25:11Z",
-            "open_issues": 707,
+            "last_commit": "2026-12-29T23:23:37Z",
+            "open_issues": 842,
             "owner": "google",
             "repo": "adk-python",
-            "stars": 22478,
+            "stars": 22884,
             "topics": [
               "agent",
               "agentic",
@@ -2186,8 +2458,37 @@
         },
         {
           "node_type": "item",
+          "title": "PydanticAI",
+          "description": "Type-safe AI agent framework built on Pydantic with structured outputs and dependency injection. by @pydantic (21,879 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+            "homepage": "https://pydantic.dev/pydantic-ai",
+            "id": 818331198,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-30T03:36:16Z",
+            "open_issues": 3327,
+            "owner": "pydantic",
+            "repo": "pydantic-ai",
+            "stars": 22006,
+            "topics": [
+              "agent-framework",
+              "genai",
+              "harness",
+              "harness-engineering",
+              "llm",
+              "pydantic",
+              "python"
+            ]
+          },
+          "first_seen": "2026-08-28T23:31:13.719Z"
+        },
+        {
+          "node_type": "item",
           "title": "Coze Studio",
-          "description": "AI agent development platform with visual tools for creating, debugging, and deploying agents. by @coze-dev (21,839 stars)",
+          "description": "AI agent development platform with visual tools for creating, debugging, and deploying agents. by @coze-dev (21,865 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2197,10 +2498,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-07-29T03:18:43Z",
-            "open_issues": 579,
+            "open_issues": 608,
             "owner": "coze-dev",
             "repo": "coze-studio",
-            "stars": 21838,
+            "stars": 21879,
             "topics": [
               "agent",
               "agent-platform",
@@ -2225,37 +2526,8 @@
         },
         {
           "node_type": "item",
-          "title": "PydanticAI",
-          "description": "Type-safe AI agent framework built on Pydantic with structured outputs and dependency injection. by @pydantic (21,494 stars)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
-            "homepage": "https://pydantic.dev/pydantic-ai",
-            "id": 818331198,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-12-02T12:06:22Z",
-            "open_issues": 2445,
-            "owner": "pydantic",
-            "repo": "pydantic-ai",
-            "stars": 21503,
-            "topics": [
-              "agent-framework",
-              "genai",
-              "harness",
-              "harness-engineering",
-              "llm",
-              "pydantic",
-              "python"
-            ]
-          },
-          "first_seen": "2026-08-28T23:31:13.719Z"
-        },
-        {
-          "node_type": "item",
           "title": "Parlant",
-          "description": "The conversational control layer for customer-facing AI agents. A context-engineering framework for controlling interactions. by @emcie-co (18,366 stars)",
+          "description": "The conversational control layer for customer-facing AI agents. A context-engineering framework for controlling interactions. by @emcie-co (18,421 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2265,10 +2537,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-24T13:51:27Z",
-            "open_issues": 20,
+            "open_issues": 31,
             "owner": "emcie-co",
             "repo": "parlant",
-            "stars": 18366,
+            "stars": 18425,
             "topics": [
               "ai-agent",
               "customer-experience",
@@ -2283,38 +2555,8 @@
         },
         {
           "node_type": "item",
-          "title": "OpenFang",
-          "description": "Open-source Agent Operating System for deploying and managing AI agents. by @RightNow-AI (18,301 stars)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Open-source Agent Operating System",
-            "homepage": "https://www.openfang.sh/",
-            "id": 1166139870,
-            "language": "Rust",
-            "license": "Apache-2.0",
-            "last_commit": "2026-07-02T08:13:12Z",
-            "open_issues": 141,
-            "owner": "RightNow-AI",
-            "repo": "openfang",
-            "stars": 18304,
-            "topics": [
-              "agent-framework",
-              "ai-agents",
-              "llm",
-              "mcp",
-              "open-source",
-              "openclaw",
-              "operating-system",
-              "rust"
-            ]
-          },
-          "first_seen": "2026-08-28T23:31:13.719Z"
-        },
-        {
-          "node_type": "item",
           "title": "agents",
-          "description": "Framework for building realtime voice AI agents with speech-to-speech pipelines. by @livekit (15,436 stars)",
+          "description": "Framework for building realtime voice AI agents with speech-to-speech pipelines. by @livekit (15,996 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2323,11 +2565,11 @@
             "id": 707441527,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T11:38:03Z",
-            "open_issues": 1052,
+            "last_commit": "2026-12-30T03:52:46Z",
+            "open_issues": 1463,
             "owner": "livekit",
             "repo": "agents",
-            "stars": 15438,
+            "stars": 16120,
             "topics": [
               "agents",
               "ai",
@@ -2342,7 +2584,7 @@
         {
           "node_type": "item",
           "title": "ten-framework",
-          "description": "Open-source framework for building conversational voice AI agents. by @TEN-framework (11,250 stars)",
+          "description": "Open-source framework for building conversational voice AI agents. by @TEN-framework (11,284 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2351,11 +2593,11 @@
             "id": 817354652,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T11:05:08Z",
-            "open_issues": 275,
+            "last_commit": "2026-12-29T13:01:50Z",
+            "open_issues": 288,
             "owner": "TEN-framework",
             "repo": "ten-framework",
-            "stars": 11250,
+            "stars": 11296,
             "topics": [
               "ai",
               "multi-modal",
@@ -2369,7 +2611,7 @@
         {
           "node_type": "item",
           "title": "Agent-Squad",
-          "description": "Flexible framework for managing multiple AI agents and handling complex conversations. by @2FastLabs (7,808 stars)",
+          "description": "Flexible framework for managing multiple AI agents and handling complex conversations. by @2FastLabs (7,821 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2378,11 +2620,11 @@
             "id": 832647441,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-11T10:44:50Z",
-            "open_issues": 136,
+            "last_commit": "2026-12-16T19:46:10Z",
+            "open_issues": 143,
             "owner": "2FastLabs",
             "repo": "agent-squad",
-            "stars": 7808,
+            "stars": 7826,
             "topics": [
               "agentic-ai",
               "agents",
@@ -2411,7 +2653,7 @@
         {
           "node_type": "item",
           "title": "PySpur",
-          "description": "Visual playground for agentic workflows with rapid iteration on multi-agent pipelines. by @PySpur-Dev (5,808 stars)",
+          "description": "Visual playground for agentic workflows with rapid iteration on multi-agent pipelines. by @PySpur-Dev (5,812 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2424,7 +2666,7 @@
             "open_issues": 45,
             "owner": "PySpur-Dev",
             "repo": "pyspur",
-            "stars": 5807,
+            "stars": 5818,
             "topics": [
               "agent",
               "agents",
@@ -2453,7 +2695,7 @@
         {
           "node_type": "item",
           "title": "MS-Agent",
-          "description": "Lightweight framework by ModelScope to empower agentic execution of complex tasks with memory and deep research. by @modelscope (4,438 stars)",
+          "description": "Lightweight framework by ModelScope to empower agentic execution of complex tasks with memory and deep research. by @modelscope (4,448 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2462,11 +2704,11 @@
             "id": 674153903,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T11:39:44Z",
-            "open_issues": 94,
+            "last_commit": "2026-12-29T21:15:34Z",
+            "open_issues": 126,
             "owner": "modelscope",
             "repo": "ms-agent",
-            "stars": 4437,
+            "stars": 4453,
             "topics": [
               "agentic-insight",
               "agentic-search",
@@ -2481,7 +2723,7 @@
         {
           "node_type": "item",
           "title": "SandBase Harness",
-          "description": "Local-first, self-hosted AI agent runtime with sandboxed sessions, MCP tool governance, persistent memory, credentials, audit and replay, and a local Console. by @sandbaseai (642 stars)",
+          "description": "Local-first, self-hosted AI agent runtime with sandboxed sessions, MCP tool governance, persistent memory, credentials, audit and replay, and a local Console. by @sandbaseai (643 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2491,10 +2733,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-29T14:12:59Z",
-            "open_issues": 15,
+            "open_issues": 21,
             "owner": "sandbaseai",
             "repo": "sandbase-harness",
-            "stars": 642,
+            "stars": 645,
             "topics": [
               "agent-harness",
               "agent-observability",
@@ -2529,7 +2771,7 @@
         {
           "node_type": "item",
           "title": "Claude Code",
-          "description": "Terminal-native agentic coding tool from Anthropic. Understands your codebase and executes tasks through natural language. by @anthropics (157,817 stars)",
+          "description": "Terminal-native agentic coding tool from Anthropic. Understands your codebase and executes tasks through natural language. by @anthropics (160,167 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2538,11 +2780,11 @@
             "id": 937253475,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-12-02T01:06:12Z",
-            "open_issues": 15997,
+            "last_commit": "2026-12-30T03:35:36Z",
+            "open_issues": 12864,
             "owner": "anthropics",
             "repo": "claude-code",
-            "stars": 157857,
+            "stars": 160938,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -2550,41 +2792,20 @@
         {
           "node_type": "item",
           "title": "Codex",
-          "description": "Lightweight coding agent from OpenAI written in Rust. Runs locally as CLI, IDE extension, or desktop app. by @OpenAI (137,040 stars)",
+          "description": "Lightweight coding agent from OpenAI written in Rust. Runs locally as CLI, IDE extension, or desktop app. by @OpenAI (139,716 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Lightweight coding agent that runs in your terminal",
+            "description": "Coding agent that runs in your terminal",
             "homepage": null,
             "id": 965415649,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T12:23:15Z",
-            "open_issues": 29232,
+            "last_commit": "2026-12-28T18:09:12Z",
+            "open_issues": 31649,
             "owner": "openai",
             "repo": "codex",
-            "stars": 137081,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T23:31:13.719Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Pi",
-          "description": "Self-extensible coding agent and agent harness. Bundles an interactive coding CLI, an agent runtime with tool calling and state, and a unified multi-provider LLM API. by @earendil-works (125,152 stars)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-            "homepage": null,
-            "id": 1035029907,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-12-02T12:12:15Z",
-            "open_issues": 316,
-            "owner": "earendil-works",
-            "repo": "pi",
-            "stars": 125214,
+            "stars": 140624,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -2592,7 +2813,7 @@
         {
           "node_type": "item",
           "title": "Taste-Skill",
-          "description": "High-Agency frontend skill that helps AI generate less generic, more tasteful outputs. by @Leonxlnx (124,263 stars)",
+          "description": "High-Agency frontend skill that helps AI generate less generic, more tasteful outputs. by @Leonxlnx (132,564 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2601,11 +2822,11 @@
             "id": 1162099055,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T23:58:12Z",
-            "open_issues": 33,
+            "last_commit": "2026-12-28T16:57:34Z",
+            "open_issues": 84,
             "owner": "Leonxlnx",
             "repo": "taste-skill",
-            "stars": 124418,
+            "stars": 135088,
             "topics": [
               "agent-skills",
               "ai-agents",
@@ -2624,8 +2845,29 @@
         },
         {
           "node_type": "item",
+          "title": "Pi",
+          "description": "Self-extensible coding agent and agent harness. Bundles an interactive coding CLI, an agent runtime with tool calling and state, and a unified multi-provider LLM API. by @earendil-works (128,643 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+            "homepage": null,
+            "id": 1035029907,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-12-30T01:00:41Z",
+            "open_issues": 329,
+            "owner": "earendil-works",
+            "repo": "pi",
+            "stars": 130543,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T23:31:13.719Z"
+        },
+        {
+          "node_type": "item",
           "title": "agent-skills",
-          "description": "Production-grade engineering skills and best practices for AI coding agents. by @addyosmani (121,907 stars)",
+          "description": "Production-grade engineering skills and best practices for AI coding agents. by @addyosmani (126,327 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2634,11 +2876,11 @@
             "id": 1158722119,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-24T07:11:17Z",
-            "open_issues": 131,
+            "last_commit": "2026-12-30T03:30:23Z",
+            "open_issues": 130,
             "owner": "addyosmani",
             "repo": "agent-skills",
-            "stars": 121967,
+            "stars": 127459,
             "topics": [
               "agent-skills",
               "antigravity",
@@ -2653,7 +2895,7 @@
         {
           "node_type": "item",
           "title": "Cline",
-          "description": "Autonomous coding agent available as an IDE extension, CLI, or SDK. Plans and executes multi-step edits with human-in-the-loop approval. by @cline (72,033 stars)",
+          "description": "Autonomous coding agent available as an IDE extension, CLI, or SDK. Plans and executes multi-step edits with human-in-the-loop approval. by @cline (72,308 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2662,11 +2904,11 @@
             "id": 824874689,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T20:23:43Z",
-            "open_issues": 1829,
+            "last_commit": "2026-12-23T21:24:18Z",
+            "open_issues": 1938,
             "owner": "cline",
             "repo": "cline",
-            "stars": 72038,
+            "stars": 72438,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -2674,7 +2916,7 @@
         {
           "node_type": "item",
           "title": "goose",
-          "description": "Open-source extensible AI coding agent that goes beyond code suggestions. by @aaif-goose (57,223 stars)",
+          "description": "Open-source extensible AI coding agent that goes beyond code suggestions. by @aaif-goose (58,089 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2683,11 +2925,11 @@
             "id": 846698999,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T12:11:58Z",
-            "open_issues": 580,
+            "last_commit": "2026-12-29T00:26:35Z",
+            "open_issues": 737,
             "owner": "aaif-goose",
             "repo": "goose",
-            "stars": 57242,
+            "stars": 58371,
             "topics": [
               "acp",
               "ai",
@@ -2700,7 +2942,7 @@
         {
           "node_type": "item",
           "title": "Aider",
-          "description": "AI pair programming in your terminal. Edit code with LLMs across 100+ languages with deep Git integration. by @Aider-AI (50,341 stars)",
+          "description": "AI pair programming in your terminal. Edit code with LLMs across 100+ languages with deep Git integration. by @Aider-AI (50,567 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2710,10 +2952,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-05-22T14:02:20Z",
-            "open_issues": 2016,
+            "open_issues": 2104,
             "owner": "Aider-AI",
             "repo": "aider",
-            "stars": 50337,
+            "stars": 50651,
             "topics": [
               "anthropic",
               "chatgpt",
@@ -2735,20 +2977,20 @@
         {
           "node_type": "item",
           "title": "context-mode",
-          "description": "Context window optimization tool for AI coding agents with sandboxed tool output and 98% token reduction. by @mksglu (34,672 stars)",
+          "description": "Context window optimization tool for AI coding agents with sandboxed tool output and 98% token reduction. by @mksglu (43,990 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
             "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-            "homepage": "https://contextmode.ai",
+            "homepage": "https://contextmode.ai/engine",
             "id": 1164477708,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T03:35:18Z",
-            "open_issues": 15,
+            "last_commit": "2026-12-30T03:27:32Z",
+            "open_issues": 53,
             "owner": "mksglu",
             "repo": "context-mode",
-            "stars": 34688,
+            "stars": 45237,
             "topics": [
               "antigravity",
               "claude",
@@ -2777,20 +3019,20 @@
         {
           "node_type": "item",
           "title": "Qwen Code",
-          "description": "Open-source AI coding agent that lives in your terminal, optimized for Qwen-Coder models. by @QwenLM (31,080 stars)",
+          "description": "Open-source AI coding agent that lives in your terminal, optimized for Qwen-Coder models. by @QwenLM (31,534 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "An open-source AI coding agent that lives in your terminal.",
+            "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
             "homepage": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
             "id": 1008713177,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T12:22:45Z",
-            "open_issues": 2648,
+            "last_commit": "2026-12-30T03:58:06Z",
+            "open_issues": 2602,
             "owner": "QwenLM",
             "repo": "qwen-code",
-            "stars": 31088,
+            "stars": 31691,
             "topics": [
               "agentic",
               "ai",
@@ -2811,7 +3053,7 @@
         {
           "node_type": "item",
           "title": "SWE-Agent",
-          "description": "Automatically fix GitHub issues and handle cybersecurity challenges. State-of-the-art on SWE-bench. by @SWE-agent (20,906 stars)",
+          "description": "Automatically fix GitHub issues and handle cybersecurity challenges. State-of-the-art on SWE-bench. by @SWE-agent (21,022 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2820,11 +3062,11 @@
             "id": 780737106,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-23T23:02:05Z",
-            "open_issues": 187,
+            "last_commit": "2026-12-21T23:24:58Z",
+            "open_issues": 207,
             "owner": "SWE-agent",
             "repo": "SWE-agent",
-            "stars": 20910,
+            "stars": 21051,
             "topics": [
               "agent",
               "agent-based-model",
@@ -2840,7 +3082,7 @@
         {
           "node_type": "item",
           "title": "Devika",
-          "description": "The first open-source implementation of an Agentic Software Engineer. An open-source alternative to Devin. by @stitionai (19,544 stars)",
+          "description": "The first open-source implementation of an Agentic Software Engineer. An open-source alternative to Devin. by @stitionai (19,538 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2853,7 +3095,7 @@
             "open_issues": 202,
             "owner": "stitionai",
             "repo": "devika",
-            "stars": 19542,
+            "stars": 19541,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -2861,7 +3103,7 @@
         {
           "node_type": "item",
           "title": "Plandex",
-          "description": "Open-source AI coding agent designed for large projects and complex real-world tasks with persistent context. by @plandex-ai (15,936 stars)",
+          "description": "Open-source AI coding agent designed for large projects and complex real-world tasks with persistent context. by @plandex-ai (15,937 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2871,10 +3113,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2025-10-03T21:49:58Z",
-            "open_issues": 71,
+            "open_issues": 72,
             "owner": "plandex-ai",
             "repo": "plandex",
-            "stars": 15937,
+            "stars": 15945,
             "topics": [
               "ai",
               "ai-agents",
@@ -2899,7 +3141,7 @@
         {
           "node_type": "item",
           "title": "Trae Agent",
-          "description": "LLM-based agent by ByteDance for general-purpose software engineering tasks. by @bytedance (12,230 stars)",
+          "description": "LLM-based agent by ByteDance for general-purpose software engineering tasks. by @bytedance (12,261 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2909,10 +3151,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-02-05T11:21:00Z",
-            "open_issues": 269,
+            "open_issues": 293,
             "owner": "bytedance",
             "repo": "trae-agent",
-            "stars": 12230,
+            "stars": 12262,
             "topics": [
               "agent",
               "llm",
@@ -2924,7 +3166,7 @@
         {
           "node_type": "item",
           "title": "Open SWE",
-          "description": "Open-source asynchronous coding agent by LangChain for software engineering tasks. by @langchain-ai (11,279 stars)",
+          "description": "Open-source asynchronous coding agent by LangChain for software engineering tasks. by @langchain-ai (11,348 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2933,11 +3175,11 @@
             "id": 987975584,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T12:18:55Z",
+            "last_commit": "2026-12-30T02:21:34Z",
             "open_issues": 2,
             "owner": "langchain-ai",
             "repo": "open-swe",
-            "stars": 11280,
+            "stars": 11375,
             "topics": [
               "agent",
               "agents",
@@ -2954,7 +3196,7 @@
         {
           "node_type": "item",
           "title": "Mini-SWE-Agent",
-          "description": "The 100-line AI agent that solves GitHub issues. Radically simple but scores >74% on SWE-bench verified. by @SWE-agent (10,237 stars)",
+          "description": "The 100-line AI agent that solves GitHub issues. Radically simple but scores >74% on SWE-bench verified. by @SWE-agent (10,810 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2963,11 +3205,11 @@
             "id": 1010318950,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-23T23:02:13Z",
-            "open_issues": 161,
+            "last_commit": "2026-12-21T23:24:21Z",
+            "open_issues": 251,
             "owner": "SWE-agent",
             "repo": "mini-swe-agent",
-            "stars": 10250,
+            "stars": 11011,
             "topics": [
               "agent",
               "agentic-ai",
@@ -2982,7 +3224,7 @@
         {
           "node_type": "item",
           "title": "Reflexion",
-          "description": "Language agents with verbal reinforcement learning. Agents that learn from mistakes through self-reflection. by @noahshinn (3,455 stars)",
+          "description": "Language agents with verbal reinforcement learning. Agents that learn from mistakes through self-reflection. by @noahshinn (3,474 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2995,7 +3237,7 @@
             "open_issues": 28,
             "owner": "noahshinn",
             "repo": "reflexion",
-            "stars": 3456,
+            "stars": 3476,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -3007,7 +3249,7 @@
         {
           "node_type": "item",
           "title": "OrcaReplay",
-          "description": "Records a coding agent's exchange with its model provider and replays the run without calling the provider; replay can fork from available checkpoints onto a different model. Recorded tool calls still execute on replay. by @Continuum-AI-Corp (1,267 stars)",
+          "description": "Records a coding agent's exchange with its model provider and replays the run without calling the provider; replay can fork from available checkpoints onto a different model. Recorded tool calls still execute on replay. by @Continuum-AI-Corp (1,245 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3017,10 +3259,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-10-01T09:18:56Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "Continuum-AI-Corp",
             "repo": "OrcaReplay",
-            "stars": 1269,
+            "stars": 1252,
             "topics": [
               "agent-debugging",
               "agent-tracing",
@@ -3043,8 +3285,44 @@
         },
         {
           "node_type": "item",
+          "title": "AI-Driven Dev",
+          "description": "AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases. by @ai-driven-dev (612 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Marketplace Framework AI-Driven Dev : Context Engineering, Plugins, Agents, Skills, Hooks, Templates, SDLC",
+            "homepage": "https://www.ai-driven-development.org",
+            "id": 1151742228,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-12-29T21:14:06Z",
+            "open_issues": 92,
+            "owner": "ai-driven-dev",
+            "repo": "framework",
+            "stars": 614,
+            "topics": [
+              "agent",
+              "agentic",
+              "ai",
+              "ai-driven-dev",
+              "ai-driven-development",
+              "commands",
+              "context-engineering",
+              "harness-engineering",
+              "hooks",
+              "marketplace",
+              "plugins",
+              "rules",
+              "sdlc",
+              "skills"
+            ]
+          },
+          "first_seen": "2026-12-30T04:03:09.876Z"
+        },
+        {
+          "node_type": "item",
           "title": "Orbi",
-          "description": "Self-hosted coding agent that takes a labeled GitHub issue to an independently reviewed, merged pull request and, when requested, a tagged release. by @orbi-build (263 stars)",
+          "description": "Self-hosted coding agent that takes a labeled GitHub issue to an independently reviewed, merged pull request and, when requested, a tagged release. by @orbi-build (273 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3053,11 +3331,11 @@
             "id": 1345151921,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T12:16:23Z",
-            "open_issues": 18,
+            "last_commit": "2026-12-28T12:26:31Z",
+            "open_issues": 2,
             "owner": "orbi-build",
             "repo": "orbi",
-            "stars": 263,
+            "stars": 276,
             "topics": [
               "agpl",
               "ai-agent",
@@ -3085,7 +3363,7 @@
         {
           "node_type": "item",
           "title": "Autohand Code",
-          "description": "Self-evolving coding agent that runs in your terminal. by @autohandai (219 stars)",
+          "description": "Self-evolving coding agent that runs in your terminal. by @autohandai (227 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3094,11 +3372,11 @@
             "id": 1114841676,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T05:13:11Z",
-            "open_issues": 42,
+            "last_commit": "2026-12-29T20:18:08Z",
+            "open_issues": 53,
             "owner": "autohandai",
             "repo": "code-cli",
-            "stars": 219,
+            "stars": 228,
             "topics": [
               "agentic-ai",
               "ai",
@@ -3125,7 +3403,7 @@
         {
           "node_type": "item",
           "title": "Ivy Tendril",
-          "description": "Source-available agentic software factory for coordinating parallel Git worktrees with programmatic verification and review workflows. Licensed under FSL-1.1-ALv2, which restricts Competing Use. by @Ivy-Interactive (204 stars)",
+          "description": "Source-available agentic software factory for coordinating parallel Git worktrees with programmatic verification and review workflows. Licensed under FSL-1.1-ALv2, which restricts Competing Use. by @Ivy-Interactive (209 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3134,11 +3412,11 @@
             "id": 1211796176,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T11:29:36Z",
+            "last_commit": "2026-12-21T11:24:13Z",
             "open_issues": 175,
             "owner": "Ivy-Interactive",
             "repo": "Ivy-Tendril",
-            "stars": 204,
+            "stars": 211,
             "topics": [
               "agentic-coding",
               "agentic-workflow",
@@ -3165,8 +3443,8 @@
             "id": 1389585085,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T14:28:37Z",
-            "open_issues": 16,
+            "last_commit": "2026-12-30T02:30:46Z",
+            "open_issues": 17,
             "owner": "benord-labs",
             "repo": "frink",
             "stars": 61,
@@ -3204,7 +3482,7 @@
         {
           "node_type": "item",
           "title": "MetaGPT",
-          "description": "Multi-agent framework that assigns roles to GPTs to form a collaborative software entity. by @FoundationAgents (71,550 stars)",
+          "description": "Multi-agent framework that assigns roles to GPTs to form a collaborative software entity. by @FoundationAgents (71,848 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3214,10 +3492,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-01-21T10:12:33Z",
-            "open_issues": 170,
+            "open_issues": 186,
             "owner": "FoundationAgents",
             "repo": "MetaGPT",
-            "stars": 71553,
+            "stars": 71889,
             "topics": [
               "agent",
               "gpt",
@@ -3231,7 +3509,7 @@
         {
           "node_type": "item",
           "title": "crewAI",
-          "description": "Framework for orchestrating role-playing autonomous AI agents for collaborative task execution. by @crewAIInc (61,421 stars)",
+          "description": "Framework for orchestrating role-playing autonomous AI agents for collaborative task execution. by @crewAIInc (62,151 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3240,11 +3518,11 @@
             "id": 710601088,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T12:21:38Z",
-            "open_issues": 1462,
+            "last_commit": "2026-12-30T00:29:36Z",
+            "open_issues": 1982,
             "owner": "crewAIInc",
             "repo": "crewAI",
-            "stars": 61433,
+            "stars": 62396,
             "topics": [
               "agents",
               "ai",
@@ -3258,7 +3536,7 @@
         {
           "node_type": "item",
           "title": "Vibe-Trading",
-          "description": "Personal trading agent for multi-agent market analysis and backtesting. by @HKUDS (39,456 stars)",
+          "description": "Personal trading agent for multi-agent market analysis and backtesting. by @HKUDS (42,623 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3267,11 +3545,11 @@
             "id": 1198306812,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T02:24:06Z",
-            "open_issues": 57,
+            "last_commit": "2026-12-29T17:57:23Z",
+            "open_issues": 142,
             "owner": "HKUDS",
             "repo": "Vibe-Trading",
-            "stars": 39485,
+            "stars": 44885,
             "topics": [
               "ai-agent",
               "algorithmic-trading",
@@ -3290,7 +3568,7 @@
         {
           "node_type": "item",
           "title": "agentscope",
-          "description": "Multi-agent platform for building agents you can see, understand and trust. by @agentscope-ai (37,023 stars)",
+          "description": "Multi-agent platform for building agents you can see, understand and trust. by @agentscope-ai (37,911 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3299,11 +3577,11 @@
             "id": 742244656,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T12:01:05Z",
-            "open_issues": 865,
+            "last_commit": "2026-12-29T10:49:20Z",
+            "open_issues": 1001,
             "owner": "agentscope-ai",
             "repo": "agentscope",
-            "stars": 37047,
+            "stars": 38158,
             "topics": [
               "agent",
               "chatbot",
@@ -3324,7 +3602,7 @@
         {
           "node_type": "item",
           "title": "openai-agents-python",
-          "description": "Lightweight framework for multi-agent workflows by OpenAI. by @openai (30,977 stars)",
+          "description": "Lightweight framework for multi-agent workflows by OpenAI. by @openai (31,497 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3333,11 +3611,11 @@
             "id": 946380199,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T12:10:04Z",
-            "open_issues": 64,
+            "last_commit": "2026-12-30T03:21:41Z",
+            "open_issues": 6,
             "owner": "openai",
             "repo": "openai-agents-python",
-            "stars": 30982,
+            "stars": 31671,
             "topics": [
               "agents",
               "ai",
@@ -3353,7 +3631,7 @@
         {
           "node_type": "item",
           "title": "GenAI Agents",
-          "description": "Comprehensive tutorials and implementations covering 50+ generative AI agent techniques from basic to advanced. by @NirDiamant (25,170 stars)",
+          "description": "Comprehensive tutorials and implementations covering 50+ generative AI agent techniques from basic to advanced. by @NirDiamant (25,366 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3363,10 +3641,10 @@
             "language": "Jupyter Notebook",
             "license": "NOASSERTION",
             "last_commit": "2026-11-24T09:20:28Z",
-            "open_issues": 22,
+            "open_issues": 26,
             "owner": "NirDiamant",
             "repo": "GenAI_Agents",
-            "stars": 25175,
+            "stars": 25441,
             "topics": [
               "agentic-ai",
               "agents",
@@ -3394,7 +3672,7 @@
         {
           "node_type": "item",
           "title": "swarm",
-          "description": "Educational framework exploring ergonomic lightweight multi-agent orchestration by OpenAI. by @openai (22,194 stars)",
+          "description": "Educational framework exploring ergonomic lightweight multi-agent orchestration by OpenAI. by @openai (22,354 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3404,10 +3682,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-04-15T17:10:28Z",
-            "open_issues": 41,
+            "open_issues": 44,
             "owner": "openai",
             "repo": "swarm",
-            "stars": 22195,
+            "stars": 22409,
             "topics": []
           },
           "first_seen": "2026-08-30T18:02:24.719Z"
@@ -3415,7 +3693,7 @@
         {
           "node_type": "item",
           "title": "camel",
-          "description": "Multi-agent framework for finding the scaling law of agents through role-playing communication. by @camel-ai (18,087 stars)",
+          "description": "Multi-agent framework for finding the scaling law of agents through role-playing communication. by @camel-ai (18,155 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3424,11 +3702,11 @@
             "id": 615510678,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T17:40:42Z",
-            "open_issues": 696,
+            "last_commit": "2026-12-21T12:47:53Z",
+            "open_issues": 776,
             "owner": "camel-ai",
             "repo": "camel",
-            "stars": 18088,
+            "stars": 18177,
             "topics": [
               "agent",
               "ai-societies",
@@ -3446,20 +3724,20 @@
         {
           "node_type": "item",
           "title": "PraisonAI",
-          "description": "AI employee team platform that automates and solves complex challenges with multi-agent collaboration. by @MervinPraison (9,833 stars)",
+          "description": "AI employee team platform that automates and solves complex challenges with multi-agent collaboration. by @MervinPraison (10,615 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+            "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
             "homepage": "https://praison.ai",
             "id": 774497032,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T12:09:44Z",
+            "last_commit": "2026-12-29T16:01:48Z",
             "open_issues": 163,
             "owner": "MervinPraison",
             "repo": "PraisonAI",
-            "stars": 9837,
+            "stars": 10643,
             "topics": [
               "agents",
               "ai",
@@ -3487,7 +3765,7 @@
         {
           "node_type": "item",
           "title": "swarms",
-          "description": "Enterprise-grade production-ready multi-agent orchestration framework. by @kyegomez (7,412 stars)",
+          "description": "Enterprise-grade production-ready multi-agent orchestration framework. by @kyegomez (7,481 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3496,11 +3774,11 @@
             "id": 639195966,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T05:57:09Z",
-            "open_issues": 628,
+            "last_commit": "2026-12-29T21:59:49Z",
+            "open_issues": 743,
             "owner": "kyegomez",
             "repo": "swarms",
-            "stars": 7414,
+            "stars": 7503,
             "topics": [
               "agentic-ai",
               "agentic-workflow",
@@ -3527,7 +3805,7 @@
         {
           "node_type": "item",
           "title": "open-multi-agent",
-          "description": "TypeScript multi-agent framework with one function call from goal to result. by @open-multi-agent (7,094 stars)",
+          "description": "TypeScript multi-agent framework with one function call from goal to result. by @open-multi-agent (7,191 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3536,11 +3814,11 @@
             "id": 1197656406,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T04:19:32Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-24T09:19:52Z",
+            "open_issues": 28,
             "owner": "open-multi-agent",
             "repo": "open-multi-agent",
-            "stars": 7096,
+            "stars": 7207,
             "topics": [
               "agent-framework",
               "agent-orchestration",
@@ -3568,7 +3846,7 @@
         {
           "node_type": "item",
           "title": "MindSearch",
-          "description": "LLM-based multi-agent framework for web search engines with deep information seeking. by @InternLM (6,949 stars)",
+          "description": "LLM-based multi-agent framework for web search engines with deep information seeking. by @InternLM (6,941 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3578,10 +3856,10 @@
             "language": "JavaScript",
             "license": "Apache-2.0",
             "last_commit": "2025-07-04T10:06:45Z",
-            "open_issues": 57,
+            "open_issues": 59,
             "owner": "InternLM",
             "repo": "MindSearch",
-            "stars": 6950,
+            "stars": 6942,
             "topics": [
               "ai-search-engine",
               "gpt",
@@ -3600,7 +3878,7 @@
         {
           "node_type": "item",
           "title": "agency-swarm",
-          "description": "Reliable multi-agent orchestration framework for building AI agent swarms. by @VRSEN (4,646 stars)",
+          "description": "Reliable multi-agent orchestration framework for building AI agent swarms. by @VRSEN (4,663 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3609,11 +3887,11 @@
             "id": 719367294,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T23:53:15Z",
-            "open_issues": 15,
+            "last_commit": "2026-12-27T16:28:49Z",
+            "open_issues": 19,
             "owner": "VRSEN",
             "repo": "agency-swarm",
-            "stars": 4646,
+            "stars": 4668,
             "topics": []
           },
           "first_seen": "2026-08-30T18:02:24.719Z"
@@ -3621,7 +3899,7 @@
         {
           "node_type": "item",
           "title": "Golutra",
-          "description": "Multi-agent AI orchestration platform for automation, workflows, and developer tools. by @golutra (3,892 stars)",
+          "description": "Multi-agent AI orchestration platform for automation, workflows, and developer tools. by @golutra (3,891 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3630,11 +3908,11 @@
             "id": 1158449837,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-19T11:42:19Z",
+            "last_commit": "2026-12-20T15:31:57Z",
             "open_issues": 47,
             "owner": "golutra",
             "repo": "golutra",
-            "stars": 3891,
+            "stars": 3897,
             "topics": [
               "agent",
               "ai",
@@ -3663,7 +3941,7 @@
         {
           "node_type": "item",
           "title": "GoClaw",
-          "description": "OpenClaw rebuilt in Go with multi-tenant isolation, 5-layer security, and native concurrency for deploying AI agent teams at scale. by @nextlevelbuilder (3,724 stars)",
+          "description": "OpenClaw rebuilt in Go with multi-tenant isolation, 5-layer security, and native concurrency for deploying AI agent teams at scale. by @nextlevelbuilder (3,744 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3672,11 +3950,11 @@
             "id": 1163814566,
             "language": "Go",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T10:19:01Z",
-            "open_issues": 298,
+            "last_commit": "2026-12-26T13:23:53Z",
+            "open_issues": 302,
             "owner": "nextlevelbuilder",
             "repo": "goclaw",
-            "stars": 3725,
+            "stars": 3748,
             "topics": [
               "agent-orchestration",
               "ai-agent",
@@ -3701,7 +3979,7 @@
         {
           "node_type": "item",
           "title": "BotSharp",
-          "description": "AI multi-agent framework built on .NET for enterprise conversational applications. by @SciSharp (3,119 stars)",
+          "description": "AI multi-agent framework built on .NET for enterprise conversational applications. by @SciSharp (3,125 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3710,11 +3988,11 @@
             "id": 114540126,
             "language": "C#",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T13:17:26Z",
-            "open_issues": 63,
+            "last_commit": "2026-12-30T00:53:51Z",
+            "open_issues": 72,
             "owner": "SciSharp",
             "repo": "BotSharp",
-            "stars": 3119,
+            "stars": 3127,
             "topics": [
               "ai-agent",
               "chatbot",
@@ -3726,7 +4004,7 @@
         {
           "node_type": "item",
           "title": "agentUniverse",
-          "description": "LLM multi-agent framework for building, customizing and running collaborative agents. by @agentuniverse-ai (2,439 stars)",
+          "description": "LLM multi-agent framework for building, customizing and running collaborative agents. by @agentuniverse-ai (2,444 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3736,10 +4014,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-10-25T01:33:11Z",
-            "open_issues": 2424,
+            "open_issues": 2418,
             "owner": "agentuniverse-ai",
             "repo": "agentUniverse",
-            "stars": 2439,
+            "stars": 2445,
             "topics": [
               "agent",
               "ai",
@@ -3757,7 +4035,7 @@
         {
           "node_type": "item",
           "title": "LLMStack",
-          "description": "No-code multi-agent framework for building LLM agent workflows and applications. by @trypromptly (2,307 stars)",
+          "description": "No-code multi-agent framework for building LLM agent workflows and applications. by @trypromptly (2,305 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3790,7 +4068,7 @@
         {
           "node_type": "item",
           "title": "Sage",
-          "description": "Multi-agent system framework for complex tasks. by @ZHangZHengEric (1,227 stars)",
+          "description": "Multi-agent system framework for complex tasks. by @ZHangZHengEric (1,217 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3799,11 +4077,11 @@
             "id": 989917360,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T08:47:27Z",
-            "open_issues": 12,
+            "last_commit": "2026-12-29T08:16:53Z",
+            "open_issues": 15,
             "owner": "ZHangZHengEric",
             "repo": "Sage",
-            "stars": 1227,
+            "stars": 1222,
             "topics": [
               "agents",
               "ai",
@@ -3829,7 +4107,7 @@
         {
           "node_type": "item",
           "title": "Promptfoo",
-          "description": "Open-source LLM evaluation and red-teaming framework. Test prompts, agents, and RAGs with 90+ model providers and 67+ security plugins. by @promptfoo (27,913 stars)",
+          "description": "Open-source LLM evaluation and red-teaming framework. Test prompts, agents, and RAGs with 90+ model providers and 67+ security plugins. by @promptfoo (28,751 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3838,11 +4116,11 @@
             "id": 633927609,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T08:22:39Z",
-            "open_issues": 1132,
+            "last_commit": "2026-12-30T04:00:35Z",
+            "open_issues": 1360,
             "owner": "promptfoo",
             "repo": "promptfoo",
-            "stars": 27926,
+            "stars": 29022,
             "topics": [
               "ci",
               "ci-cd",
@@ -3869,7 +4147,7 @@
         {
           "node_type": "item",
           "title": "TextGrad",
-          "description": "Automatic differentiation via text. Backpropagation through LLM-provided textual gradients, published in Nature. by @zou-group (3,809 stars)",
+          "description": "Automatic differentiation via text. Backpropagation through LLM-provided textual gradients, published in Nature. by @zou-group (3,817 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3879,10 +4157,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-07-25T14:30:39Z",
-            "open_issues": 67,
+            "open_issues": 68,
             "owner": "zou-group",
             "repo": "textgrad",
-            "stars": 3810,
+            "stars": 3824,
             "topics": [
               "ai-optimization",
               "compound-systems",
@@ -3892,6 +4170,27 @@
             ]
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Darwinian Evolver",
+          "description": "Open-source framework by Imbue for evolving code and prompts via Darwinian selection. by @imbue-ai (549 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Framework for evolving code and prompts inspired by Darwinian evolution",
+            "homepage": null,
+            "id": 1148395113,
+            "language": "Python",
+            "license": "AGPL-3.0",
+            "last_commit": "2026-10-01T04:41:08Z",
+            "open_issues": 3,
+            "owner": "imbue-ai",
+            "repo": "darwinian_evolver",
+            "stars": 552,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:03:09.876Z"
         }
       ],
       "title": "Prompt and Behaviour Optimization"
@@ -3902,7 +4201,7 @@
         {
           "node_type": "item",
           "title": "NeMo Guardrails",
-          "description": "NVIDIA's toolkit for adding programmable guardrails to LLM conversational systems. Policy-based safety controls. by @NVIDIA-NeMo (7,623 stars)",
+          "description": "NVIDIA's toolkit for adding programmable guardrails to LLM conversational systems. Policy-based safety controls. by @NVIDIA-NeMo (7,757 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3911,11 +4210,11 @@
             "id": 629494390,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T22:43:26Z",
-            "open_issues": 310,
+            "last_commit": "2026-12-29T11:24:40Z",
+            "open_issues": 342,
             "owner": "NVIDIA-NeMo",
             "repo": "Guardrails",
-            "stars": 7626,
+            "stars": 7898,
             "topics": [
               "agents",
               "generative-ai",
@@ -3932,8 +4231,50 @@
         },
         {
           "node_type": "item",
+          "title": "cc-safety-net",
+          "description": "Pre-execution safety guard for AI coding agents that intercepts destructive Git and filesystem commands. by @kenryu42 (2,279 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Blocks destructive Git and file system commands and access to sensitive files before AI coding agents run them. Supports Amp Code, Antigravity CLI, Claude Code, Codex, Cursor, DeepSeek Harness, Devin CLI, Factory Droid, Gemini CLI, GitHub Copilot CLI, Grok Build, Hermes Agent, Kimi Code, OpenClaw, OpenCode, Pi, Qwen Code, and VS Code.",
+            "homepage": "https://ccsafetynet.com",
+            "id": 1122873619,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-12-30T03:55:32Z",
+            "open_issues": 9,
+            "owner": "kenryu42",
+            "repo": "cc-safety-net",
+            "stars": 2327,
+            "topics": [
+              "ai-agents",
+              "ai-safety",
+              "antigravity",
+              "claude-code",
+              "claude-code-plugin",
+              "codex",
+              "coding-agent",
+              "cursor",
+              "dsh",
+              "dsh-plugin",
+              "github-copilot",
+              "guardrails",
+              "hermes-agent",
+              "hooks",
+              "openclaw",
+              "opencode",
+              "pi-extension",
+              "qwen-code",
+              "security",
+              "vscode"
+            ]
+          },
+          "first_seen": "2026-12-30T04:03:09.876Z"
+        },
+        {
+          "node_type": "item",
           "title": "AgentDoG",
-          "description": "Diagnostic guardrail framework for AI agent safety and security. Detects and intercepts unsafe agent behavior at runtime. by @AI45Lab (780 stars)",
+          "description": "Diagnostic guardrail framework for AI agent safety and security. Detects and intercepts unsafe agent behavior at runtime. by @AI45Lab (1,190 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3942,11 +4283,11 @@
             "id": 1130207504,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-12-02T07:20:03Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-25T08:17:52Z",
+            "open_issues": 4,
             "owner": "AI45Lab",
             "repo": "AgentDoG",
-            "stars": 806,
+            "stars": 1334,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -3954,27 +4295,35 @@
         {
           "node_type": "item",
           "title": "SEMAPRAX",
-          "description": "Beta systems language and toolchain for coding-agent workflows, with semantic graph and context inspection and review- and replay-checked semantic patch transactions. by @wavect (25 stars)",
+          "description": "Beta systems language and toolchain for coding-agent workflows, with semantic graph and context inspection and review- and replay-checked semantic patch transactions. by @wavect (26 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "The AI agent-native systems programming language: Meaning in. Verified machine code out. All target OS, memory managed through Ownership & fully interoperable with existing ecosystems & object-oriented AI Agents with payment capability.",
+            "description": "Semaprax is an open-source, AI-native programming language for LLMs and coding agents. Its compiler exposes a semantic program graph so agents can trace callers, inspect contracts and propose edits against a specific revision. Supported programs compile to native code or WebAssembly.",
             "homepage": "https://wavect.io/semaprax/",
             "id": 1326961553,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T19:15:21Z",
-            "open_issues": 76,
+            "last_commit": "2026-12-29T21:02:36Z",
+            "open_issues": 43,
             "owner": "wavect",
             "repo": "semaprax",
-            "stars": 25,
+            "stars": 27,
             "topics": [
+              "agent-native",
+              "agentic-coding",
               "ai-agents",
+              "ai-coding",
+              "ai-native",
+              "ai-native-language",
+              "ai-programming-language",
+              "coding-agents",
               "compiled-language",
               "compiler",
               "compiler-design",
               "developer-tools",
-              "new-programming-language",
+              "llm",
+              "llm-native",
               "program-analysis",
               "programming-language",
               "rust",
@@ -3984,6 +4333,27 @@
             ]
           },
           "first_seen": "2026-10-20T18:25:36.404Z"
+        },
+        {
+          "node_type": "item",
+          "title": "EvoPrivacy",
+          "description": "Code and stored logs for measuring and confining cross-context disclosure drift in self-evolving LLM agents by binding each learned procedure or memory note to the role, purpose and consent state of its source episode. by @yagobski (3 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Context-bound learned artifacts: code, preregistered studies, manuscript",
+            "homepage": null,
+            "id": 1460862721,
+            "language": "AGS Script",
+            "license": "MIT",
+            "last_commit": "2026-12-22T04:56:01Z",
+            "open_issues": 0,
+            "owner": "yagobski",
+            "repo": "EvoPrivacy",
+            "stars": 3,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:03:09.876Z"
         },
         {
           "node_type": "item",
@@ -3997,11 +4367,11 @@
             "id": 1440878811,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-14T15:18:49Z",
+            "last_commit": "2026-12-28T15:29:52Z",
             "open_issues": 4,
             "owner": "RishabhPande",
             "repo": "memory-poison-lab",
-            "stars": 1,
+            "stars": 2,
             "topics": [
               "agent-memory",
               "ai-agents",
@@ -4020,7 +4390,7 @@
         {
           "node_type": "item",
           "title": "LeRobot",
-          "description": "Open-source robotics framework by Hugging Face. Models, datasets, and tools for real-world robotics in PyTorch. by @huggingface (29,199 stars)",
+          "description": "Open-source robotics framework by Hugging Face. Models, datasets, and tools for real-world robotics in PyTorch. by @huggingface (29,641 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4029,11 +4399,11 @@
             "id": 748713144,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T12:20:32Z",
-            "open_issues": 1058,
+            "last_commit": "2026-12-30T03:26:49Z",
+            "open_issues": 1244,
             "owner": "huggingface",
             "repo": "lerobot",
-            "stars": 29206,
+            "stars": 29791,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -4041,7 +4411,7 @@
         {
           "node_type": "item",
           "title": "Open-AutoGLM",
-          "description": "An Open Phone Agent Model and Framework. Unlocking the AI Phone for Everyone. by @zai-org (26,708 stars)",
+          "description": "An Open Phone Agent Model and Framework. Unlocking the AI Phone for Everyone. by @zai-org (26,828 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4051,10 +4421,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-03-06T08:38:39Z",
-            "open_issues": 284,
+            "open_issues": 287,
             "owner": "zai-org",
             "repo": "Open-AutoGLM",
-            "stars": 26710,
+            "stars": 26874,
             "topics": [
               "agent",
               "phone-use-agent"
@@ -4065,7 +4435,7 @@
         {
           "node_type": "item",
           "title": "Nanobrowser",
-          "description": "Chrome extension for AI-powered web automation. Run multi-agent workflows using your own AI keys. by @nanobrowser (14,449 stars)",
+          "description": "Chrome extension for AI-powered web automation. Run multi-agent workflows using your own AI keys. by @nanobrowser (14,645 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4074,11 +4444,11 @@
             "id": 910418754,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T14:38:01Z",
-            "open_issues": 65,
+            "last_commit": "2026-12-29T09:23:04Z",
+            "open_issues": 118,
             "owner": "nanobrowser",
             "repo": "nanobrowser",
-            "stars": 14450,
+            "stars": 14698,
             "topics": [
               "agent",
               "ai-agents",
@@ -4091,7 +4461,7 @@
               "cdp",
               "chrome-agent",
               "chrome-extension",
-              "dia",
+              "computer-use",
               "manus",
               "muse",
               "n8n",
@@ -4107,7 +4477,7 @@
         {
           "node_type": "item",
           "title": "Mobile MCP",
-          "description": "Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators and Real Devices). by @mobile-next (11,053 stars)",
+          "description": "Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators and Real Devices). by @mobile-next (11,530 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4116,11 +4486,11 @@
             "id": 956657893,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T14:37:15Z",
-            "open_issues": 68,
+            "last_commit": "2026-12-26T20:14:50Z",
+            "open_issues": 113,
             "owner": "mobile-next",
             "repo": "mobile-mcp",
-            "stars": 11063,
+            "stars": 11686,
             "topics": [
               "agent",
               "android",
@@ -4147,7 +4517,7 @@
         {
           "node_type": "item",
           "title": "MobileBuildMCP",
-          "description": "A MCP server and CLI for agent use when working on iOS and macOS projects. by @getsentry (6,618 stars)",
+          "description": "A MCP server and CLI for agent use when working on iOS and macOS projects. by @getsentry (6,683 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4156,11 +4526,11 @@
             "id": 945551361,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T05:13:22Z",
-            "open_issues": 23,
+            "last_commit": "2026-12-30T03:34:48Z",
+            "open_issues": 17,
             "owner": "getsentry",
             "repo": "MobileBuildMCP",
-            "stars": 6619,
+            "stars": 6706,
             "topics": [
               "mcp",
               "mcp-server",
@@ -4176,20 +4546,20 @@
         {
           "node_type": "item",
           "title": "agent-device",
-          "description": "CLI that lets AI agents drive real iOS and Android devices — taps, text input, screenshots, and app control for mobile automation. by @callstack (5,589 stars)",
+          "description": "CLI that lets AI agents drive real iOS and Android devices — taps, text input, screenshots, and app control for mobile automation. by @callstack (5,857 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
+            "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
             "homepage": "https://agent-device.dev",
             "id": 1146193768,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T12:18:11Z",
-            "open_issues": 165,
+            "last_commit": "2026-12-30T01:45:09Z",
+            "open_issues": 175,
             "owner": "callstack",
             "repo": "agent-device",
-            "stars": 5594,
+            "stars": 5933,
             "topics": [
               "adb",
               "agentic-ai",
@@ -4241,7 +4611,7 @@
         {
           "node_type": "item",
           "title": "RAI",
-          "description": "Vendor-agnostic agentic framework for Physical AI and robotics. Connects LLM agents to ROS 2 tools for perception, reasoning, and control. by @RobotecAI (625 stars)",
+          "description": "Vendor-agnostic agentic framework for Physical AI and robotics. Connects LLM agents to ROS 2 tools for perception, reasoning, and control. by @RobotecAI (645 stars)",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -4250,11 +4620,11 @@
             "id": 810385004,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T21:01:33Z",
-            "open_issues": 77,
+            "last_commit": "2026-12-29T21:17:32Z",
+            "open_issues": 87,
             "owner": "RobotecAI",
             "repo": "rai",
-            "stars": 625,
+            "stars": 655,
             "topics": [
               "ai",
               "ai-agents-framework",
@@ -4275,6 +4645,27 @@
             ]
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
+        },
+        {
+          "node_type": "item",
+          "title": "OpenGCUA",
+          "description": "Open-source generalist computer-use agent stack combining GUI interaction and code execution. by @Tongyi-MAI (646 stars)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "An open-source stack for generalist computer-use agents, combining code execution, GUI interaction, and cross-device control.",
+            "homepage": "https://tongyi-mai.github.io/OpenGCUA/",
+            "id": 1420442370,
+            "language": "HTML",
+            "license": "Apache-2.0",
+            "last_commit": "2026-10-26T06:34:47Z",
+            "open_issues": 2,
+            "owner": "Tongyi-MAI",
+            "repo": "OpenGCUA",
+            "stars": 646,
+            "topics": []
+          },
+          "first_seen": "2026-12-30T04:03:09.876Z"
         },
         {
           "node_type": "item",
@@ -4324,10 +4715,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-09-18T05:08:56Z",
-            "open_issues": 80,
+            "open_issues": 128,
             "owner": "SWE-bench",
             "repo": "SWE-bench",
-            "stars": 6281,
+            "stars": 6380,
             "topics": [
               "benchmark",
               "language-model",
@@ -4349,10 +4740,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-02-08T17:01:05Z",
-            "open_issues": 81,
+            "open_issues": 83,
             "owner": "THUDM",
             "repo": "AgentBench",
-            "stars": 3838,
+            "stars": 3871,
             "topics": [
               "chatgpt",
               "gpt-4",
@@ -4374,11 +4765,11 @@
             "id": 705433049,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T02:03:36Z",
-            "open_issues": 181,
+            "last_commit": "2026-12-27T19:12:48Z",
+            "open_issues": 90,
             "owner": "xlang-ai",
             "repo": "OSWorld",
-            "stars": 3282,
+            "stars": 3347,
             "topics": [
               "agent",
               "artificial-intelligence",
@@ -4411,10 +4802,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2025-11-26T21:16:00Z",
-            "open_issues": 107,
+            "open_issues": 108,
             "owner": "web-arena-x",
             "repo": "webarena",
-            "stars": 1652,
+            "stars": 1658,
             "topics": [
               "agent",
               "nlp"
@@ -4434,11 +4825,11 @@
             "id": 1206519531,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-05T13:07:41Z",
-            "open_issues": 138,
+            "last_commit": "2026-12-13T03:00:56Z",
+            "open_issues": 175,
             "owner": "TIGER-AI-Lab",
             "repo": "ClawBench",
-            "stars": 1394,
+            "stars": 1460,
             "topics": [
               "agent-evaluation",
               "agentic-ai",
@@ -4477,10 +4868,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2024-08-13T03:21:32Z",
-            "open_issues": 42,
+            "open_issues": 44,
             "owner": "snap-research",
             "repo": "locomo",
-            "stars": 1299,
+            "stars": 1329,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:13.719Z"
@@ -4501,7 +4892,7 @@
             "open_issues": 10,
             "owner": "DeepCommit-ai",
             "repo": "SWE-Milestone",
-            "stars": 84,
+            "stars": 86,
             "topics": []
           },
           "first_seen": "2026-09-05T16:44:45.877Z"
@@ -4522,7 +4913,7 @@
             "open_issues": 2,
             "owner": "JingbiaoMei",
             "repo": "ATM-Bench",
-            "stars": 72,
+            "stars": 77,
             "topics": [
               "agentic-memory",
               "ai-agent",
@@ -4569,7 +4960,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T12:23:38.142Z",
+    "last_updated": "2026-12-30T04:03:09.876Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of AI Agent evolution, memory systems, multi-agent architectures, and self-improvement projects. | evomap.ai",
@@ -4577,11 +4968,11 @@
       "id": 1174978748,
       "language": "JavaScript",
       "license": "NOASSERTION",
-      "last_commit": "2026-12-02T06:03:10Z",
-      "open_issues": 2,
+      "last_commit": "2026-12-28T09:04:10Z",
+      "open_issues": 5,
       "owner": "EvoMap",
       "repo": "awesome-agent-evolution",
-      "stars": 246,
+      "stars": 260,
       "topics": [
         "a2a",
         "agent-evolution",
@@ -4605,7 +4996,7 @@
         "skills"
       ]
     },
-    "original_repository_sha": "67e9eef28897453b25f99bd91bde47c6082d4d3a",
+    "original_repository_sha": "9d9ecabd6b9cf5db37e902e711d94e7314f729a7",
     "enhanced_repository": "enhansome/enhansome-agent-evolution",
     "enhanced_repository_description": null,
     "title": "Awesome Agent Evolution with stars"
